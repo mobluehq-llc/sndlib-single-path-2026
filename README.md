@@ -1,8 +1,8 @@
-# Single-path designs for eight SNDlib telecom networks
+# Single-path designs for nine SNDlib telecom networks
 
 SNDlib (sndlib.put.poznan.pl) is a public library of telecommunication network design problems built from real networks. One of its official problem types, `U-U-M-N-S-A-N-N`, asks for the cheapest set of link capacity modules that carries every traffic demand **on a single path** (no splitting), with undirected links and demands, modular capacities, no fixed charges and no survivability requirement.
 
-SNDlib's best-solution archive (checked 9 December 2026) holds no solution for this problem type on any network, and a brief literature search found none for this exact version either. The files here give feasible designs and their total costs for eight networks.
+SNDlib's best-solution archive (checked 9 December 2026) holds no solution for this problem type on any network, and a brief literature search found none for this exact version either. The files here give feasible designs and their total costs for nine networks.
 
 | Network | Nodes / links / demands | Total cost (single path) |
 |---|---|---|
@@ -10,12 +10,15 @@ SNDlib's best-solution archive (checked 9 December 2026) holds no solution for t
 | france | 25 / 45 / 300 | 20,200 |
 | geant | 22 / 36 / 462 | 124,726 |
 | germany50 | 50 / 88 / 662 | 642,080 |
-| giul39 | 39 / 172 / 1,471 | 3,346 |
+| giul39 | 39 / 172 / 1,471 | 3,040 |
 | janos-us-ca | 39 / 122 / 1,482 | 1,495,431 |
 | nobel-eu | 28 / 41 / 378 | 861,040 |
+| ta2 | 65 / 108 / 1,869 | 41,763,569.07 |
 | zib54 | 54 / 81 / 1,501 | 12,810,641.58 |
 
 These are feasible designs (upper bounds), not proven optima.
+
+v1.1 (12 December 2026) adds ta2 and a cheaper giul39 design (3,040; v1.0 had 3,346). SNDlib's archive was re-checked on 12 December 2026 and still holds no solution for this problem type.
 
 For two networks there is a reference point from the easier version that allows splitting (`U-U-M-N-C-A-N-N`), whose optimum can only be lower or equal:
 - **germany50:** the split-routing problem was reported solved to optimality at 628,490 (H. Mittelmann, 2021; MIPLIB 2017 instance germany50-UUM, same link costs, module size and demands; MIPLIB still lists it as "hard"). Since a single-path design can never cost less than the split optimum, the design above is at most 2.2% above the single-path optimum.

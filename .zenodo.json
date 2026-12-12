@@ -1,10 +1,10 @@
 {
-  "title": "Single-path designs for eight SNDlib telecom networks (model U-U-M-N-S-A-N-N)",
+  "title": "Single-path designs for nine SNDlib telecom networks (model U-U-M-N-S-A-N-N)",
   "upload_type": "dataset",
-  "description": "<p>Feasible single-path network designs for SNDlib's U-U-M-N-S-A-N-N problem (undirected, modular capacities, single-path routing, no fixed charge, no survivability) on eight networks: abilene 194,271; france 20,200; geant 124,726; germany50 642,080; giul39 3,346; janos-us-ca 1,495,431; nobel-eu 861,040; zib54 12,810,641.58. SNDlib's best-solution archive (checked 9 December 2026) holds no solution for this model, and a brief literature search found none either. These are upper bounds, not proven optima. For germany50, the split-routing version was reported solved to optimality at 628,490 (MIPLIB 2017 germany50-UUM, H. Mittelmann 2021), so this design is at most 2.2% above the single-path optimum. They were found with AL, the automated learning software developed by MOBLUEHQ, using the open-source HiGHS MILP solver. The designs were checked by a separate program written from SNDlib's format definition; the solution files are included.</p>",
+  "description": "<p>Feasible single-path network designs for SNDlib's U-U-M-N-S-A-N-N problem (undirected, modular capacities, single-path routing, no fixed charge, no survivability) on nine networks: abilene 194,271; france 20,200; geant 124,726; germany50 642,080; giul39 3,040; janos-us-ca 1,495,431; nobel-eu 861,040; ta2 41,763,569.07; zib54 12,810,641.58. SNDlib's best-solution archive (checked 9 and 12 December 2026) holds no solution for this model, and a brief literature search found none either. These are upper bounds, not proven optima. For germany50, the split-routing version was reported solved to optimality at 628,490 (MIPLIB 2017 germany50-UUM, H. Mittelmann 2021), so this design is at most 2.2% above the single-path optimum. They were found with AL, the automated learning software developed by MOBLUEHQ, using the open-source HiGHS MILP solver. The designs were checked by a separate program written from SNDlib's format definition; the solution files are included.</p>",
   "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
   "license": "cc-by-4.0",
   "keywords": ["network design", "telecommunications", "SNDlib", "single-path routing", "benchmark", "operations research"],
   "related_identifiers": [{"identifier": "https://sndlib.put.poznan.pl", "relation": "isSupplementTo"}],
-  "version": "v1.0"
+  "version": "v1.1"
 }
