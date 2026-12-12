@@ -1,7 +1,7 @@
 {
   "title": "Single-path designs for ten SNDlib telecom networks (model U-U-M-N-S-A-N-N)",
   "upload_type": "dataset",
-  "description": "<p>Feasible single-path network designs for SNDlib's U-U-M-N-S-A-N-N problem (undirected, modular capacities, single-path routing, no fixed charge, no survivability) on ten networks: abilene 194,271; cost266 23,754,036.70; france 20,200; geant 124,726; germany50 642,080; giul39 2,794; janos-us-ca 1,495,431; nobel-eu 861,040; ta2 41,232,863.58; zib54 12,810,641.58. For six of these networks no earlier single-path design was found. SNDlib's archive holds designs filed under the related model U-U-E-N-S-A-N-N for four of them, which are also valid single-path designs: ours are cheaper for nobel-eu (earlier 901,580), cost266 (27,681,734.21) and ta2 (74,210,308.23), and the earlier zib54 design (11,026,881.36, S. Orlowski, 2005) is cheaper than ours. france matches SNDlib's split-routing lower bound of 20,200 and is therefore optimal; the others are upper bounds. For germany50, the split-routing version was reported solved to optimality at 628,490 (MIPLIB 2017 germany50-UUM, H. Mittelmann 2021), so this design is at most 2.2% above the single-path optimum. They were found with AL, the automated learning software developed by MOBLUEHQ, using the open-source HiGHS MILP solver. The designs were checked by a separate program written from SNDlib's format definition; the solution files are included. A maintained list of best known values is at https://www.mobluehq.com/blog/single-path-records.html</p>",
+  "description": "<p>Feasible single-path network designs for SNDlib's U-U-M-N-S-A-N-N problem (undirected, modular capacities, single-path routing, no fixed charge, no survivability) on ten networks: abilene 194,271; cost266 23,731,895.23; france 20,200; geant 124,726; germany50 642,080; giul39 2,775; janos-us-ca 1,495,431; nobel-eu 861,040; ta2 41,232,863.58; zib54 12,810,641.58. For six of these networks no earlier single-path design was found. SNDlib's archive holds designs filed under the related model U-U-E-N-S-A-N-N for four of them, which are also valid single-path designs: ours are cheaper for nobel-eu (earlier 901,580), cost266 (27,681,734.21) and ta2 (74,210,308.23), and the earlier zib54 design (11,026,881.36, S. Orlowski, 2005) is cheaper than ours. france matches SNDlib's split-routing lower bound of 20,200 and is therefore optimal; the others are upper bounds. For germany50, the split-routing version was reported solved to optimality at 628,490 (MIPLIB 2017 germany50-UUM, H. Mittelmann 2021), so this design is at most 2.2% above the single-path optimum. They were found with AL, the automated learning software developed by MOBLUEHQ, using the open-source HiGHS MILP solver. The designs were checked by a separate program written from SNDlib's format definition; the solution files are included. A maintained list of best known values is at https://www.mobluehq.com/blog/single-path-records.html</p>",
   "creators": [
     {
       "name": "Faust, Adam",
@@ -23,5 +23,5 @@
       "relation": "isSupplementTo"
     }
   ],
-  "version": "v1.3"
+  "version": "v1.4"
 }
