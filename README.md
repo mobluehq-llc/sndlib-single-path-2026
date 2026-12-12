@@ -2,7 +2,7 @@
 
 SNDlib (sndlib.put.poznan.pl) is a public library of telecommunication network design problems built from real networks. One of its official problem types, `U-U-M-N-S-A-N-N`, asks for the cheapest set of link capacity modules that carries every traffic demand **on a single path** (no splitting), with undirected links and demands, modular capacities, no fixed charges and no survivability requirement.
 
-SNDlib's best-solution archive (checked 9 December 2026) holds no solution for this problem type on any network, and a brief literature search found none for this exact version either. The files here give feasible designs and their total costs for ten networks.
+The files here give feasible designs and their total costs for ten networks. For six of them we found no earlier single-path design. SNDlib's archive holds designs for four of them filed under the related model `U-U-E-N-S-A-N-N` (one module type per link), which are also valid designs for this problem: ours are cheaper for nobel-eu (earlier 901,580), cost266 (27,681,734.21) and ta2 (74,210,308.23); for zib54 the earlier design (11,026,881.36, S. Orlowski, ZIB, 2005) is cheaper than ours. Best known values are kept at https://www.mobluehq.com/blog/single-path-records.html
 
 | Network | Nodes / links / demands | Total cost (single path) |
 |---|---|---|
@@ -14,18 +14,20 @@ SNDlib's best-solution archive (checked 9 December 2026) holds no solution for t
 | giul39 | 39 / 172 / 1,471 | 2,794 |
 | janos-us-ca | 39 / 122 / 1,482 | 1,495,431 |
 | nobel-eu | 28 / 41 / 378 | 861,040 |
-| ta2 | 65 / 108 / 1,869 | 41,262,347.19 |
+| ta2 | 65 / 108 / 1,869 | 41,232,863.58 |
 | zib54 | 54 / 81 / 1,501 | 12,810,641.58 |
 
-These are feasible designs (upper bounds), not proven optima.
+france is optimal (it matches the split-routing lower bound below); the others are feasible designs (upper bounds), not proven optima.
 
 v1.1 (12 December 2026) adds ta2 and a cheaper giul39 design (3,040; v1.0 had 3,346). SNDlib's archive was re-checked on 12 December 2026 and still holds no solution for this problem type.
 
 v1.2 (12 December 2026) adds cost266 and cheaper designs for giul39 (2,794) and ta2 (41,262,347.19).
 
+v1.3 (12 December 2026) adds a cheaper ta2 design (41,232,863.58) and corrects the description: earlier versions said SNDlib's archive held no solution for this problem; it holds designs for four networks under the related `U-U-E-N-S-A-N-N` model, listed above. It also marks france as optimal.
+
 For two networks there is a reference point from the easier version that allows splitting (`U-U-M-N-C-A-N-N`), whose optimum can only be lower or equal:
 - **germany50:** the split-routing problem was reported solved to optimality at 628,490 (H. Mittelmann, 2021; MIPLIB 2017 instance germany50-UUM, same link costs, module size and demands; MIPLIB still lists it as "hard"). Since a single-path design can never cost less than the split optimum, the design above is at most 2.2% above the single-path optimum.
-- **france:** SNDlib's best split-routing solution costs 20,200 (best known, not proven optimal), the same as the single-path design above.
+- **france:** SNDlib lists 20,200 as both the best split-routing solution and its lower bound, so the single-path design above at 20,200 is optimal.
 
 ## How they were found
 
