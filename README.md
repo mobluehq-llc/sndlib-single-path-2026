@@ -13,8 +13,8 @@ The files here give feasible designs and their total costs for ten networks. For
 | germany50 | 50 / 88 / 662 | 642,080 |
 | giul39 | 39 / 172 / 1,471 | 2,775 |
 | janos-us-ca | 39 / 122 / 1,482 | 1,495,431 |
-| nobel-eu | 28 / 41 / 378 | 861,040 |
-| ta2 | 65 / 108 / 1,869 | 41,232,863.58 |
+| nobel-eu | 28 / 41 / 378 | 857,890 |
+| ta2 | 65 / 108 / 1,869 | 41,070,703.56 |
 | zib54 | 54 / 81 / 1,501 | 12,810,641.58 |
 
 france is optimal (it matches the split-routing lower bound below); the others are feasible designs (upper bounds), not proven optima.
@@ -26,6 +26,8 @@ v1.2 (12 December 2026) adds cost266 and cheaper designs for giul39 (2,794) and 
 v1.3 (12 December 2026) adds a cheaper ta2 design (41,232,863.58) and corrects the description: earlier versions said SNDlib's archive held no solution for this problem; it holds designs for four networks under the related `U-U-E-N-S-A-N-N` model, listed above. It also marks france as optimal.
 
 v1.4 (12 December 2026) adds cheaper designs for cost266 (23,731,895.23) and giul39 (2,775).
+
+v1.5 (13 December 2026) adds cheaper designs for nobel-eu (857,890) and ta2 (41,070,703.56).
 
 For two networks there is a reference point from the easier version that allows splitting (`U-U-M-N-C-A-N-N`), whose optimum can only be lower or equal:
 - **germany50:** the split-routing problem was reported solved to optimality at 628,490 (H. Mittelmann, 2021; MIPLIB 2017 instance germany50-UUM, same link costs, module size and demands; MIPLIB still lists it as "hard"). Since a single-path design can never cost less than the split optimum, the design above is at most 2.2% above the single-path optimum.

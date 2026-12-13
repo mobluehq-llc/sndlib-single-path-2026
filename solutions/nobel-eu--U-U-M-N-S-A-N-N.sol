@@ -4,21 +4,21 @@
 LINK-CONFIGURATIONS (
   L1 ( 40.00 6.00 )
   L2 ( 40.00 3.00 )
-  L3 ( 20.00 1.00 40.00 6.00 )
+  L3 ( 40.00 7.00 )
   L4 ( 40.00 4.00 )
   L5 ( 40.00 1.00 )
   L6 ( 40.00 1.00 )
-  L7 ( 40.00 4.00 )
-  L8 ( 40.00 2.00 )
+  L7 ( 40.00 3.00 )
+  L8 ( 40.00 1.00 )
   L9 ( 40.00 2.00 )
-  L10 ( 40.00 2.00 )
-  L11 ( 40.00 4.00 )
-  L12 ( 40.00 9.00 )
+  L10 ( 20.00 1.00 40.00 1.00 )
+  L11 ( 20.00 1.00 40.00 3.00 )
+  L12 ( 40.00 10.00 )
   L13 ( 40.00 3.00 )
   L14 ( 40.00 3.00 )
   L15 ( 40.00 5.00 )
-  L16 ( 40.00 1.00 )
-  L17 ( 40.00 3.00 )
+  L16 ( 40.00 2.00 )
+  L17 ( 40.00 4.00 )
   L18 ( 40.00 5.00 )
   L19 ( 40.00 1.00 )
   L20 ( 40.00 2.00 )
@@ -28,21 +28,21 @@ LINK-CONFIGURATIONS (
   L24 ( 20.00 1.00 40.00 3.00 )
   L25 ( 40.00 4.00 )
   L26 ( 40.00 7.00 )
-  L27 ( 40.00 6.00 )
+  L27 ( 20.00 1.00 40.00 6.00 )
   L28 ( 40.00 5.00 )
-  L29 ( 40.00 4.00 )
+  L29 ( 40.00 3.00 )
   L30 ( 40.00 6.00 )
-  L31 ( 40.00 5.00 )
-  L32 ( 40.00 7.00 )
-  L33 ( 40.00 3.00 )
+  L31 ( 40.00 4.00 )
+  L32 ( 40.00 6.00 )
+  L33 ( 40.00 4.00 )
   L34 ( 40.00 1.00 )
-  L35 ( 40.00 2.00 )
+  L35 ( 40.00 3.00 )
   L36 ( 40.00 2.00 )
-  L37 ( 40.00 2.00 )
+  L37 ( 40.00 1.00 )
   L38 ( 40.00 2.00 )
   L39 ( 420.00 1.00 )
-  L40 ( 20.00 1.00 40.00 3.00 )
-  L41 ( 40.00 1.00 )
+  L40 ( 40.00 3.00 )
+  L41 ( 40.00 2.00 )
 )
 
 ROUTINGS NOS (
@@ -50,7 +50,7 @@ ROUTINGS NOS (
     6.00 ( L3 L12 L14 L20 L9 L5 )
   )
   AmsterdamBarcelona (
-    6.00 ( L4 L28 L29 L7 )
+    6.00 ( L1 L18 L27 L40 L39 L7 )
   )
   AmsterdamBelgrade (
     2.00 ( L3 L12 L14 L20 L9 )
@@ -65,13 +65,13 @@ ROUTINGS NOS (
     16.00 ( L1 )
   )
   AmsterdamBudapest (
-    4.00 ( L3 L12 L15 L21 )
+    4.00 ( L3 L12 L14 L20 )
   )
   AmsterdamCopenhagen (
     8.00 ( L3 L12 L11 )
   )
   AmsterdamDublin (
-    4.00 ( L2 L23 )
+    4.00 ( L4 L24 )
   )
   AmsterdamFrankfurt (
     20.00 ( L1 L18 )
@@ -110,7 +110,7 @@ ROUTINGS NOS (
     14.00 ( L1 L18 L26 L30 L31 )
   )
   AmsterdamStockholm (
-    12.00 ( L3 L12 L11 L22 L34 )
+    12.00 ( L3 L12 L15 L38 )
   )
   AmsterdamStrasbourg (
     10.00 ( L1 L18 L27 )
@@ -122,7 +122,7 @@ ROUTINGS NOS (
     18.00 ( L3 L12 L15 )
   )
   AmsterdamZagreb (
-    2.00 ( L1 L18 L26 L33 L41 )
+    2.00 ( L3 L12 L13 L33 L41 )
   )
   AmsterdamZurich (
     8.00 ( L1 L18 L27 L40 )
@@ -134,13 +134,13 @@ ROUTINGS NOS (
     2.00 ( L5 )
   )
   AthensBerlin (
-    2.00 ( L6 L31 L30 L13 )
+    2.00 ( L5 L9 L20 L14 )
   )
   AthensBordeaux (
-    2.00 ( L6 L31 L32 L39 L7 L8 L16 )
+    2.00 ( L6 L31 L32 L39 L29 L17 )
   )
   AthensBrussels (
-    2.00 ( L6 L31 L30 L26 L18 )
+    2.00 ( L5 L10 L41 L33 L26 L18 )
   )
   AthensBudapest (
     2.00 ( L5 L9 )
@@ -149,10 +149,10 @@ ROUTINGS NOS (
     2.00 ( L5 L9 L20 L14 L11 )
   )
   AthensDublin (
-    2.00 ( L6 L31 L32 L39 L29 L28 L24 )
+    2.00 ( L5 L9 L20 L14 L12 L3 L2 L23 )
   )
   AthensFrankfurt (
-    8.00 ( L5 L10 L41 L33 L26 )
+    8.00 ( L6 L31 L30 L26 )
   )
   AthensGlasgow (
     2.00 ( L5 L9 L20 L14 L12 L3 L2 )
@@ -176,7 +176,7 @@ ROUTINGS NOS (
     2.00 ( L6 L31 L30 )
   )
   AthensOslo (
-    2.00 ( L5 L9 L21 L38 L34 )
+    2.00 ( L5 L9 L20 L14 L11 L22 )
   )
   AthensParis (
     2.00 ( L6 L31 L32 L39 L29 )
@@ -206,7 +206,7 @@ ROUTINGS NOS (
     2.00 ( L6 L31 L32 )
   )
   BarcelonaBelgrade (
-    2.00 ( L7 L39 L32 L31 L37 L10 )
+    2.00 ( L7 L39 L32 L31 L6 L5 )
   )
   BarcelonaBerlin (
     4.00 ( L7 L39 L32 L30 L13 )
@@ -221,16 +221,16 @@ ROUTINGS NOS (
     2.00 ( L7 L39 L32 L31 L37 L10 L9 )
   )
   BarcelonaCopenhagen (
-    2.00 ( L7 L39 L32 L30 L13 L11 )
+    2.00 ( L7 L39 L32 L30 L33 L36 L14 L11 )
   )
   BarcelonaDublin (
-    2.00 ( L7 L29 L28 L24 )
+    2.00 ( L8 L16 L17 L28 L24 )
   )
   BarcelonaFrankfurt (
     18.00 ( L7 L39 L40 L27 )
   )
   BarcelonaGlasgow (
-    4.00 ( L7 L29 L28 L24 L23 )
+    4.00 ( L8 L16 L17 L28 L24 L23 )
   )
   BarcelonaHamburg (
     4.00 ( L7 L39 L40 L27 L25 )
@@ -251,13 +251,13 @@ ROUTINGS NOS (
     4.00 ( L7 L39 L32 L30 )
   )
   BarcelonaOslo (
-    2.00 ( L7 L39 L40 L27 L26 L13 L11 L22 )
+    2.00 ( L7 L39 L32 L30 L13 L11 L22 )
   )
   BarcelonaParis (
-    2.00 ( L7 L29 )
+    2.00 ( L8 L16 L17 )
   )
   BarcelonaPrague (
-    2.00 ( L7 L39 L32 L30 L33 L36 )
+    2.00 ( L7 L39 L32 L30 L13 L14 )
   )
   BarcelonaRome (
     4.00 ( L7 L39 L32 L31 )
@@ -269,7 +269,7 @@ ROUTINGS NOS (
     2.00 ( L7 L39 L40 )
   )
   BarcelonaVienna (
-    2.00 ( L7 L39 L32 L31 L37 L41 )
+    2.00 ( L7 L39 L32 L30 L33 )
   )
   BarcelonaWarsaw (
     4.00 ( L7 L39 L32 L30 L13 L15 )
@@ -284,7 +284,7 @@ ROUTINGS NOS (
     2.00 ( L9 L20 L14 )
   )
   BelgradeBordeaux (
-    2.00 ( L10 L37 L31 L32 L39 L29 L17 )
+    2.00 ( L10 L41 L33 L26 L27 L35 L17 )
   )
   BelgradeBrussels (
     2.00 ( L10 L41 L33 L26 L18 )
@@ -293,10 +293,10 @@ ROUTINGS NOS (
     2.00 ( L9 )
   )
   BelgradeCopenhagen (
-    2.00 ( L9 L20 L14 L11 )
+    2.00 ( L9 L21 L38 L34 L22 )
   )
   BelgradeDublin (
-    2.00 ( L10 L37 L31 L32 L39 L29 L28 L24 )
+    2.00 ( L9 L20 L14 L12 L3 L2 L23 )
   )
   BelgradeFrankfurt (
     4.00 ( L10 L41 L33 L26 )
@@ -305,7 +305,7 @@ ROUTINGS NOS (
     2.00 ( L9 L20 L14 L12 L3 L2 )
   )
   BelgradeHamburg (
-    2.00 ( L9 L20 L14 L12 )
+    2.00 ( L9 L21 L15 L12 )
   )
   BelgradeLondon (
     2.00 ( L9 L20 L14 L12 L3 L4 )
@@ -317,7 +317,7 @@ ROUTINGS NOS (
     2.00 ( L10 L37 L31 L32 L39 L7 L8 )
   )
   BelgradeMilan (
-    2.00 ( L10 L37 L31 )
+    2.00 ( L10 L41 L33 L30 )
   )
   BelgradeMunich (
     2.00 ( L10 L41 L33 )
@@ -338,7 +338,7 @@ ROUTINGS NOS (
     2.00 ( L9 L21 L38 )
   )
   BelgradeStrasbourg (
-    2.00 ( L10 L37 L31 L32 L40 )
+    2.00 ( L10 L41 L33 L26 L27 )
   )
   BelgradeVienna (
     2.00 ( L10 L41 )
@@ -350,10 +350,10 @@ ROUTINGS NOS (
     2.00 ( L10 )
   )
   BelgradeZurich (
-    2.00 ( L10 L37 L31 L32 )
+    2.00 ( L10 L41 L33 L30 L32 )
   )
   BerlinBordeaux (
-    2.00 ( L13 L26 L27 L35 L17 )
+    2.00 ( L12 L3 L1 L19 L17 )
   )
   BerlinBrussels (
     4.00 ( L12 L3 L1 )
@@ -383,7 +383,7 @@ ROUTINGS NOS (
     4.00 ( L13 L30 L32 L39 )
   )
   BerlinMadrid (
-    2.00 ( L13 L30 L32 L39 L7 L8 )
+    2.00 ( L12 L25 L27 L35 L17 L16 )
   )
   BerlinMilan (
     6.00 ( L13 L30 )
@@ -395,19 +395,19 @@ ROUTINGS NOS (
     2.00 ( L11 L22 )
   )
   BerlinParis (
-    4.00 ( L12 L25 L27 L35 )
+    4.00 ( L12 L3 L1 L19 )
   )
   BerlinPrague (
     8.00 ( L14 )
   )
   BerlinRome (
-    4.00 ( L13 L30 L31 )
+    4.00 ( L14 L36 L41 L37 )
   )
   BerlinStockholm (
     4.00 ( L15 L38 )
   )
   BerlinStrasbourg (
-    4.00 ( L13 L26 L27 )
+    4.00 ( L12 L25 L27 )
   )
   BerlinVienna (
     4.00 ( L14 L36 )
@@ -428,7 +428,7 @@ ROUTINGS NOS (
     2.00 ( L17 L35 L27 L26 L33 L36 L20 )
   )
   BordeauxCopenhagen (
-    2.00 ( L17 L19 L1 L3 L12 L11 )
+    2.00 ( L17 L35 L27 L25 L12 L11 )
   )
   BordeauxDublin (
     2.00 ( L17 L28 L24 )
@@ -440,7 +440,7 @@ ROUTINGS NOS (
     4.00 ( L17 L28 L24 L23 )
   )
   BordeauxHamburg (
-    2.00 ( L17 L19 L1 L3 )
+    2.00 ( L17 L35 L27 L25 )
   )
   BordeauxLondon (
     16.00 ( L17 L28 )
@@ -455,7 +455,7 @@ ROUTINGS NOS (
     4.00 ( L17 L29 L39 L32 )
   )
   BordeauxMunich (
-    4.00 ( L17 L29 L39 L32 L30 )
+    4.00 ( L17 L35 L27 L26 )
   )
   BordeauxOslo (
     2.00 ( L17 L35 L27 L25 L12 L11 L22 )
@@ -464,7 +464,7 @@ ROUTINGS NOS (
     4.00 ( L17 )
   )
   BordeauxPrague (
-    2.00 ( L17 L35 L27 L26 L33 L36 )
+    2.00 ( L17 L28 L4 L3 L12 L14 )
   )
   BordeauxRome (
     4.00 ( L17 L29 L39 L32 L31 )
@@ -476,25 +476,25 @@ ROUTINGS NOS (
     2.00 ( L17 L35 )
   )
   BordeauxVienna (
-    2.00 ( L17 L29 L39 L32 L30 L33 )
+    2.00 ( L17 L35 L27 L26 L33 )
   )
   BordeauxWarsaw (
-    2.00 ( L17 L35 L27 L25 L12 L15 )
+    2.00 ( L17 L19 L1 L3 L12 L15 )
   )
   BordeauxZagreb (
-    2.00 ( L17 L29 L39 L32 L31 L37 )
+    2.00 ( L17 L35 L40 L32 L30 L33 L41 )
   )
   BordeauxZurich (
-    2.00 ( L17 L29 L39 )
+    2.00 ( L16 L8 L7 L39 )
   )
   BrusselsBudapest (
-    2.00 ( L1 L3 L12 L14 L20 )
+    2.00 ( L18 L26 L33 L36 L20 )
   )
   BrusselsCopenhagen (
     2.00 ( L1 L3 L12 L11 )
   )
   BrusselsDublin (
-    2.00 ( L19 L28 L24 )
+    2.00 ( L1 L4 L24 )
   )
   BrusselsFrankfurt (
     10.00 ( L18 )
@@ -509,19 +509,19 @@ ROUTINGS NOS (
     10.00 ( L1 L4 )
   )
   BrusselsLyon (
-    2.00 ( L19 L29 )
+    2.00 ( L18 L27 L40 L39 )
   )
   BrusselsMadrid (
-    2.00 ( L19 L29 L7 L8 )
+    2.00 ( L18 L27 L35 L17 L16 )
   )
   BrusselsMilan (
-    4.00 ( L18 L27 L40 L32 )
+    4.00 ( L18 L26 L30 )
   )
   BrusselsMunich (
     4.00 ( L18 L26 )
   )
   BrusselsOslo (
-    2.00 ( L1 L3 L12 L11 L22 )
+    2.00 ( L18 L25 L12 L11 L22 )
   )
   BrusselsParis (
     4.00 ( L19 )
@@ -545,7 +545,7 @@ ROUTINGS NOS (
     4.00 ( L1 L3 L12 L15 )
   )
   BrusselsZagreb (
-    2.00 ( L18 L26 L30 L31 L37 )
+    2.00 ( L18 L26 L33 L41 )
   )
   BrusselsZurich (
     2.00 ( L19 L29 L39 )
@@ -554,10 +554,10 @@ ROUTINGS NOS (
     2.00 ( L20 L14 L11 )
   )
   BudapestDublin (
-    2.00 ( L20 L14 L12 L3 L4 L24 )
+    2.00 ( L20 L14 L12 L3 L2 L23 )
   )
   BudapestFrankfurt (
-    8.00 ( L20 L14 L12 L25 )
+    8.00 ( L20 L36 L33 L26 )
   )
   BudapestGlasgow (
     2.00 ( L20 L14 L12 L3 L2 )
@@ -572,7 +572,7 @@ ROUTINGS NOS (
     2.00 ( L9 L10 L37 L31 L32 L39 )
   )
   BudapestMadrid (
-    2.00 ( L9 L10 L37 L31 L32 L39 L7 L8 )
+    2.00 ( L20 L36 L33 L30 L32 L39 L7 L8 )
   )
   BudapestMilan (
     2.00 ( L20 L36 L33 L30 )
@@ -584,7 +584,7 @@ ROUTINGS NOS (
     2.00 ( L20 L14 L11 L22 )
   )
   BudapestParis (
-    2.00 ( L20 L36 L33 L26 L27 L35 )
+    2.00 ( L20 L14 L12 L3 L4 L28 )
   )
   BudapestPrague (
     2.00 ( L20 )
@@ -596,10 +596,10 @@ ROUTINGS NOS (
     2.00 ( L21 L38 )
   )
   BudapestStrasbourg (
-    2.00 ( L20 L36 L33 L26 L27 )
+    2.00 ( L9 L10 L41 L33 L26 L27 )
   )
   BudapestVienna (
-    4.00 ( L20 L36 )
+    4.00 ( L9 L10 L41 )
   )
   BudapestWarsaw (
     4.00 ( L21 )
@@ -611,7 +611,7 @@ ROUTINGS NOS (
     2.00 ( L9 L10 L37 L31 L32 )
   )
   CopenhagenDublin (
-    2.00 ( L11 L12 L3 L2 L23 )
+    2.00 ( L11 L12 L3 L4 L24 )
   )
   CopenhagenFrankfurt (
     4.00 ( L11 L13 L26 )
@@ -629,7 +629,7 @@ ROUTINGS NOS (
     2.00 ( L11 L13 L30 L32 L39 )
   )
   CopenhagenMadrid (
-    2.00 ( L11 L13 L30 L32 L39 L7 L8 )
+    2.00 ( L11 L12 L3 L4 L28 L17 L16 )
   )
   CopenhagenMilan (
     2.00 ( L11 L13 L30 )
@@ -653,22 +653,22 @@ ROUTINGS NOS (
     2.00 ( L11 L15 L38 )
   )
   CopenhagenStrasbourg (
-    2.00 ( L11 L13 L26 L27 )
+    2.00 ( L11 L12 L25 L27 )
   )
   CopenhagenVienna (
     2.00 ( L11 L13 L33 )
   )
   CopenhagenWarsaw (
-    4.00 ( L11 L15 )
+    4.00 ( L22 L34 L38 )
   )
   CopenhagenZagreb (
-    2.00 ( L11 L14 L20 L9 L10 )
+    2.00 ( L11 L14 L36 L41 )
   )
   CopenhagenZurich (
     2.00 ( L11 L13 L30 L32 )
   )
   DublinFrankfurt (
-    2.00 ( L24 L28 L19 L18 )
+    2.00 ( L24 L4 L1 L18 )
   )
   DublinGlasgow (
     4.00 ( L23 )
@@ -686,13 +686,13 @@ ROUTINGS NOS (
     2.00 ( L24 L28 L17 L16 )
   )
   DublinMilan (
-    2.00 ( L24 L28 L35 L40 L32 )
+    2.00 ( L24 L28 L29 L39 L32 )
   )
   DublinMunich (
-    2.00 ( L24 L28 L35 L27 L26 )
+    2.00 ( L23 L2 L1 L18 L26 )
   )
   DublinOslo (
-    2.00 ( L23 L2 L3 L12 L11 L22 )
+    2.00 ( L24 L4 L3 L12 L11 L22 )
   )
   DublinParis (
     2.00 ( L24 L28 )
@@ -710,13 +710,13 @@ ROUTINGS NOS (
     2.00 ( L24 L28 L35 )
   )
   DublinVienna (
-    2.00 ( L24 L4 L1 L18 L26 L33 )
+    2.00 ( L24 L4 L3 L12 L13 L33 )
   )
   DublinWarsaw (
     2.00 ( L23 L2 L3 L12 L15 )
   )
   DublinZagreb (
-    2.00 ( L24 L28 L29 L39 L32 L31 L37 )
+    2.00 ( L24 L4 L1 L18 L26 L33 L41 )
   )
   DublinZurich (
     2.00 ( L24 L28 L29 L39 )
@@ -734,7 +734,7 @@ ROUTINGS NOS (
     16.00 ( L27 L40 L39 )
   )
   FrankfurtMadrid (
-    10.00 ( L27 L40 L39 L7 L8 )
+    10.00 ( L27 L35 L17 L16 )
   )
   FrankfurtMilan (
     28.00 ( L26 L30 )
@@ -755,7 +755,7 @@ ROUTINGS NOS (
     26.00 ( L26 L30 L31 )
   )
   FrankfurtStockholm (
-    8.00 ( L25 L12 L15 L38 )
+    8.00 ( L25 L12 L11 L22 L34 )
   )
   FrankfurtStrasbourg (
     24.00 ( L27 )
@@ -767,7 +767,7 @@ ROUTINGS NOS (
     34.00 ( L25 L12 L15 )
   )
   FrankfurtZagreb (
-    4.00 ( L26 L30 L31 L37 )
+    4.00 ( L26 L33 L41 )
   )
   FrankfurtZurich (
     14.00 ( L27 L40 )
@@ -815,7 +815,7 @@ ROUTINGS NOS (
     8.00 ( L2 L3 L12 L15 )
   )
   GlasgowZagreb (
-    2.00 ( L2 L1 L18 L26 L33 L41 )
+    2.00 ( L2 L3 L12 L13 L33 L41 )
   )
   GlasgowZurich (
     4.00 ( L23 L24 L28 L29 L39 )
@@ -827,16 +827,16 @@ ROUTINGS NOS (
     4.00 ( L25 L27 L40 L39 )
   )
   HamburgMadrid (
-    2.00 ( L25 L27 L40 L39 L7 L8 )
+    2.00 ( L25 L27 L35 L17 L16 )
   )
   HamburgMilan (
     6.00 ( L25 L27 L40 L32 )
   )
   HamburgMunich (
-    6.00 ( L25 L26 )
+    6.00 ( L12 L13 )
   )
   HamburgOslo (
-    2.00 ( L12 L11 L22 )
+    2.00 ( L12 L15 L38 L34 )
   )
   HamburgParis (
     4.00 ( L25 L27 L35 )
@@ -845,7 +845,7 @@ ROUTINGS NOS (
     4.00 ( L12 L14 )
   )
   HamburgRome (
-    4.00 ( L12 L14 L36 L41 L37 )
+    4.00 ( L12 L13 L30 L31 )
   )
   HamburgStockholm (
     4.00 ( L12 L11 L22 L34 )
@@ -854,16 +854,16 @@ ROUTINGS NOS (
     4.00 ( L25 L27 )
   )
   HamburgVienna (
-    2.00 ( L12 L14 L36 )
+    2.00 ( L12 L13 L33 )
   )
   HamburgWarsaw (
     8.00 ( L12 L15 )
   )
   HamburgZagreb (
-    2.00 ( L12 L14 L36 L41 )
+    2.00 ( L12 L13 L33 L41 )
   )
   HamburgZurich (
-    4.00 ( L25 L27 L40 )
+    4.00 ( L12 L13 L30 L32 )
   )
   LondonLyon (
     8.00 ( L28 L29 )
@@ -875,7 +875,7 @@ ROUTINGS NOS (
     12.00 ( L28 L29 L39 L32 )
   )
   LondonMunich (
-    12.00 ( L4 L1 L18 L26 )
+    12.00 ( L28 L35 L27 L26 )
   )
   LondonOslo (
     4.00 ( L4 L3 L12 L11 L22 )
@@ -902,7 +902,7 @@ ROUTINGS NOS (
     12.00 ( L4 L3 L12 L15 )
   )
   LondonZagreb (
-    2.00 ( L28 L29 L39 L32 L31 L37 )
+    2.00 ( L28 L35 L27 L26 L33 L41 )
   )
   LondonZurich (
     6.00 ( L28 L29 L39 )
@@ -929,7 +929,7 @@ ROUTINGS NOS (
     4.00 ( L39 L32 L31 )
   )
   LyonStockholm (
-    2.00 ( L39 L32 L30 L13 L11 L22 L34 )
+    2.00 ( L39 L32 L30 L13 L15 L38 )
   )
   LyonStrasbourg (
     4.00 ( L39 L40 )
@@ -950,10 +950,10 @@ ROUTINGS NOS (
     4.00 ( L8 L7 L39 L32 )
   )
   MadridMunich (
-    4.00 ( L8 L7 L39 L32 L30 )
+    4.00 ( L16 L17 L35 L27 L26 )
   )
   MadridOslo (
-    2.00 ( L8 L7 L39 L32 L30 L13 L11 L22 )
+    2.00 ( L16 L17 L35 L27 L25 L12 L11 L22 )
   )
   MadridParis (
     2.00 ( L16 L17 )
@@ -965,19 +965,19 @@ ROUTINGS NOS (
     4.00 ( L8 L7 L39 L32 L31 )
   )
   MadridStockholm (
-    2.00 ( L8 L7 L39 L32 L30 L13 L15 L38 )
+    2.00 ( L16 L17 L19 L1 L3 L12 L15 L38 )
   )
   MadridStrasbourg (
-    2.00 ( L8 L7 L39 L40 )
+    2.00 ( L16 L17 L35 )
   )
   MadridVienna (
     2.00 ( L8 L7 L39 L32 L30 L33 )
   )
   MadridWarsaw (
-    4.00 ( L8 L7 L39 L32 L30 L13 L15 )
+    4.00 ( L16 L17 L35 L27 L25 L12 L15 )
   )
   MadridZagreb (
-    2.00 ( L8 L7 L39 L32 L31 L37 )
+    2.00 ( L8 L7 L39 L32 L30 L33 L41 )
   )
   MadridZurich (
     2.00 ( L8 L7 L39 )
@@ -998,7 +998,7 @@ ROUTINGS NOS (
     10.00 ( L31 )
   )
   MilanStockholm (
-    2.00 ( L30 L13 L11 L22 L34 )
+    2.00 ( L30 L13 L15 L38 )
   )
   MilanStrasbourg (
     8.00 ( L32 L40 )
@@ -1010,7 +1010,7 @@ ROUTINGS NOS (
     6.00 ( L30 L13 L15 )
   )
   MilanZagreb (
-    2.00 ( L31 L37 )
+    2.00 ( L30 L33 L41 )
   )
   MilanZurich (
     8.00 ( L32 )
@@ -1040,7 +1040,7 @@ ROUTINGS NOS (
     8.00 ( L13 L15 )
   )
   MunichZagreb (
-    2.00 ( L30 L31 L37 )
+    2.00 ( L33 L41 )
   )
   MunichZurich (
     6.00 ( L30 L32 )
@@ -1049,7 +1049,7 @@ ROUTINGS NOS (
     2.00 ( L22 L11 L12 L25 L27 L35 )
   )
   OsloPrague (
-    2.00 ( L22 L11 L14 )
+    2.00 ( L34 L38 L15 L14 )
   )
   OsloRome (
     2.00 ( L34 L38 L21 L9 L10 L37 )
@@ -1058,10 +1058,10 @@ ROUTINGS NOS (
     2.00 ( L22 L11 L15 L38 )
   )
   OsloStrasbourg (
-    2.00 ( L22 L11 L12 L25 L27 )
+    2.00 ( L22 L11 L13 L26 L27 )
   )
   OsloVienna (
-    2.00 ( L22 L11 L14 L36 )
+    2.00 ( L22 L11 L13 L33 )
   )
   OsloWarsaw (
     2.00 ( L34 L38 )
@@ -1073,7 +1073,7 @@ ROUTINGS NOS (
     2.00 ( L22 L11 L13 L30 L32 )
   )
   ParisPrague (
-    2.00 ( L35 L27 L26 L33 L36 )
+    2.00 ( L19 L1 L3 L12 L14 )
   )
   ParisRome (
     4.00 ( L29 L39 L32 L31 )
@@ -1091,19 +1091,19 @@ ROUTINGS NOS (
     4.00 ( L35 L27 L25 L12 L15 )
   )
   ParisZagreb (
-    2.00 ( L29 L39 L32 L31 L37 )
+    2.00 ( L35 L27 L26 L33 L41 )
   )
   ParisZurich (
     2.00 ( L29 L39 )
   )
   PragueRome (
-    4.00 ( L20 L9 L10 L37 )
+    4.00 ( L36 L41 L37 )
   )
   PragueStockholm (
-    2.00 ( L14 L15 L38 )
+    2.00 ( L14 L11 L22 L34 )
   )
   PragueStrasbourg (
-    2.00 ( L36 L33 L26 L27 )
+    2.00 ( L14 L12 L25 L27 )
   )
   PragueVienna (
     4.00 ( L36 )
@@ -1112,7 +1112,7 @@ ROUTINGS NOS (
     6.00 ( L14 L15 )
   )
   PragueZagreb (
-    2.00 ( L20 L9 L10 )
+    2.00 ( L36 L41 )
   )
   PragueZurich (
     2.00 ( L36 L33 L30 L32 )
@@ -1136,10 +1136,10 @@ ROUTINGS NOS (
     4.00 ( L31 L32 )
   )
   StockholmStrasbourg (
-    2.00 ( L38 L15 L12 L25 L27 )
+    2.00 ( L34 L22 L11 L12 L25 L27 )
   )
   StockholmVienna (
-    2.00 ( L38 L15 L14 L36 )
+    2.00 ( L38 L15 L13 L33 )
   )
   StockholmWarsaw (
     4.00 ( L38 )
@@ -1154,16 +1154,16 @@ ROUTINGS NOS (
     2.00 ( L27 L26 L33 )
   )
   StrasbourgWarsaw (
-    4.00 ( L27 L26 L13 L15 )
+    4.00 ( L27 L25 L12 L15 )
   )
   StrasbourgZagreb (
-    2.00 ( L40 L32 L31 L37 )
+    2.00 ( L27 L26 L33 L41 )
   )
   StrasbourgZurich (
     8.00 ( L40 )
   )
   ViennaWarsaw (
-    4.00 ( L36 L14 L15 )
+    4.00 ( L36 L20 L21 )
   )
   ViennaZagreb (
     2.00 ( L41 )
@@ -1172,12 +1172,12 @@ ROUTINGS NOS (
     2.00 ( L33 L30 L32 )
   )
   WarsawZagreb (
-    2.00 ( L21 L9 L10 )
+    2.00 ( L15 L14 L36 L41 )
   )
   WarsawZurich (
     4.00 ( L15 L13 L30 L32 )
   )
   ZagrebZurich (
-    2.00 ( L37 L31 L32 )
+    2.00 ( L41 L33 L30 L32 )
   )
 )
