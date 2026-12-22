@@ -4,57 +4,57 @@
 LINK-CONFIGURATIONS (
   L1 ( 40.00 5.00 )
   L2 ( 40.00 5.00 )
-  L3 ( 40.00 1.00 )
+  L3 ( 40.00 2.00 )
   L4 ( 40.00 5.00 )
   L5 ( 40.00 1.00 )
   L6 ( 40.00 5.00 )
   L7 ( 40.00 2.00 )
   L8 ( 40.00 1.00 )
   L9 ( 40.00 4.00 )
-  L10 ( 40.00 2.00 )
+  L10 ( 40.00 1.00 )
   L11 ( 40.00 1.00 )
-  L12 ( 40.00 1.00 )
-  L13 ( 40.00 2.00 )
+  L12 ( 40.00 2.00 )
+  L13 ( 40.00 1.00 )
   L14 ( 40.00 3.00 )
   L15 ( 40.00 3.00 )
   L16 ( 40.00 2.00 )
   L17 ( 40.00 1.00 )
-  L18 ( 40.00 4.00 )
-  L19 ( 40.00 3.00 )
+  L18 ( 40.00 5.00 )
+  L19 ( 40.00 4.00 )
   L20 ( 40.00 1.00 )
   L21 ( 40.00 1.00 )
-  L22 ( 40.00 2.00 )
+  L22 ( 40.00 1.00 )
   L23 ( 40.00 1.00 )
-  L24 ( 40.00 2.00 )
+  L24 ( 40.00 1.00 )
   L25 ( 40.00 2.00 )
   L26 ( )
   L27 ( 40.00 1.00 )
   L28 ( 40.00 2.00 )
   L29 ( 40.00 3.00 )
-  L30 ( 40.00 2.00 )
+  L30 ( 40.00 1.00 )
   L31 ( 40.00 1.00 )
   L32 ( 40.00 1.00 )
   L33 ( 40.00 1.00 )
-  L34 ( 40.00 3.00 )
-  L35 ( 40.00 3.00 )
+  L34 ( 40.00 4.00 )
+  L35 ( 40.00 4.00 )
   L36 ( 40.00 1.00 )
   L37 ( 40.00 1.00 )
   L38 ( 40.00 1.00 )
   L39 ( 40.00 2.00 )
-  L40 ( 40.00 1.00 )
-  L41 ( 40.00 5.00 )
-  L42 ( 40.00 1.00 )
+  L40 ( )
+  L41 ( 40.00 4.00 )
+  L42 ( 40.00 2.00 )
   L43 ( 40.00 3.00 )
-  L44 ( 40.00 3.00 )
-  L45 ( 40.00 2.00 )
+  L44 ( 40.00 4.00 )
+  L45 ( 40.00 1.00 )
   L46 ( 40.00 1.00 )
   L47 ( 40.00 2.00 )
   L48 ( 40.00 1.00 )
   L49 ( 40.00 1.00 )
   L50 ( 40.00 1.00 )
   L51 ( 40.00 1.00 )
-  L52 ( 40.00 3.00 )
-  L53 ( 40.00 3.00 )
+  L52 ( 40.00 4.00 )
+  L53 ( 40.00 2.00 )
   L54 ( 40.00 1.00 )
   L55 ( 40.00 2.00 )
   L56 ( 40.00 5.00 )
@@ -63,10 +63,10 @@ LINK-CONFIGURATIONS (
   L59 ( 40.00 4.00 )
   L60 ( 40.00 4.00 )
   L61 ( 40.00 3.00 )
-  L62 ( 40.00 2.00 )
-  L63 ( 40.00 1.00 )
-  L64 ( 40.00 1.00 )
-  L65 ( 40.00 1.00 )
+  L62 ( 40.00 3.00 )
+  L63 ( )
+  L64 ( 40.00 2.00 )
+  L65 ( )
   L66 ( 40.00 2.00 )
   L67 ( 40.00 1.00 )
   L68 ( 40.00 1.00 )
@@ -87,8 +87,8 @@ LINK-CONFIGURATIONS (
   L83 ( )
   L84 ( 40.00 2.00 )
   L85 ( )
-  L86 ( 40.00 3.00 )
-  L87 ( 40.00 3.00 )
+  L86 ( 40.00 2.00 )
+  L87 ( 40.00 4.00 )
   L88 ( 40.00 1.00 )
 )
 
@@ -115,16 +115,16 @@ ROUTINGS NOS (
     2.00 ( L2 L8 )
   )
   Essen_Wesel (
-    2.00 ( L1 L4 L5 L10 )
+    2.00 ( L3 )
   )
   Essen_Berlin (
     2.00 ( L2 L9 L56 L41 L25 )
   )
   Essen_Leipzig (
-    2.00 ( L2 L9 L34 L31 L27 )
+    2.00 ( L2 L9 L34 L28 )
   )
   Essen_Dresden (
-    2.00 ( L2 L9 L34 L33 L32 )
+    2.00 ( L2 L9 L34 L31 )
   )
   Essen_Erfurt (
     2.00 ( L2 L9 L34 )
@@ -133,7 +133,7 @@ ROUTINGS NOS (
     2.00 ( L2 L9 L34 L33 )
   )
   Essen_Schwerin (
-    2.00 ( L2 L9 L56 L44 L39 )
+    2.00 ( L3 L20 L45 L47 L43 L39 )
   )
   Essen_Magdeburg (
     2.00 ( L2 L9 L56 L41 )
@@ -142,7 +142,7 @@ ROUTINGS NOS (
     2.00 ( L2 L9 L56 L44 )
   )
   Essen_Bremen (
-    2.00 ( L3 L21 L49 L45 )
+    2.00 ( L3 L20 L45 )
   )
   Essen_Kiel (
     2.00 ( L3 L20 L45 L46 L51 L48 )
@@ -151,25 +151,25 @@ ROUTINGS NOS (
     2.00 ( L3 L21 )
   )
   Essen_Hannover (
-    2.00 ( L3 L20 L45 L47 )
+    2.00 ( L2 L7 L12 L52 )
   )
   Essen_Bielefeld (
     2.00 ( L2 L7 L12 )
   )
   Essen_Osnabrueck (
-    2.00 ( L2 L7 L13 )
+    2.00 ( L3 L20 L50 )
   )
   Essen_Frankfurt (
     2.00 ( L1 L4 L6 L15 )
   )
   Essen_Darmstadt (
-    2.00 ( L2 L8 L19 L60 L59 )
+    2.00 ( L1 L4 L6 L15 L59 )
   )
   Essen_Mannheim (
-    2.00 ( L1 L4 L6 L15 L59 L62 )
+    2.00 ( L2 L8 L19 L60 L59 L62 )
   )
   Essen_Saarbruecken (
-    2.00 ( L1 L4 L6 L16 L65 )
+    2.00 ( L3 L10 L11 L68 )
   )
   Essen_Stuttgart (
     2.00 ( L2 L9 L58 L69 L74 )
@@ -178,16 +178,16 @@ ROUTINGS NOS (
     2.00 ( L1 L4 L6 L16 L66 )
   )
   Essen_Muenchen (
-    2.00 ( L2 L9 L34 L35 L87 L82 )
+    2.00 ( L2 L9 L58 L69 L84 L79 )
   )
   Essen_Augsburg (
-    2.00 ( L2 L9 L58 L69 L84 )
+    2.00 ( L2 L9 L34 L35 L84 )
   )
   Essen_Nuernberg (
     2.00 ( L2 L9 L58 L69 L87 )
   )
   Essen_Wuerzburg (
-    2.00 ( L2 L9 L58 L69 )
+    2.00 ( L2 L9 L34 L35 )
   )
   Duesseldorf_Koeln (
     76.00 ( L4 )
@@ -211,13 +211,13 @@ ROUTINGS NOS (
     5.00 ( L1 L3 )
   )
   Duesseldorf_Berlin (
-    4.00 ( L1 L2 L9 L56 L41 L25 )
+    4.00 ( L1 L2 L9 L34 L31 L23 )
   )
   Duesseldorf_Leipzig (
     2.00 ( L1 L2 L9 L34 L28 )
   )
   Duesseldorf_Dresden (
-    2.00 ( L1 L2 L9 L34 L31 )
+    2.00 ( L1 L2 L9 L34 L33 L32 )
   )
   Duesseldorf_Erfurt (
     2.00 ( L1 L2 L9 L34 )
@@ -241,7 +241,7 @@ ROUTINGS NOS (
     2.00 ( L1 L3 L20 L45 L46 L51 L48 )
   )
   Duesseldorf_Oldenburg (
-    2.00 ( L4 L5 L10 L20 )
+    2.00 ( L1 L3 L20 )
   )
   Duesseldorf_Flensburg (
     2.00 ( L1 L3 L21 L49 L45 L46 L51 )
@@ -250,10 +250,10 @@ ROUTINGS NOS (
     2.00 ( L1 L3 L21 L49 L45 L46 )
   )
   Duesseldorf_Norden (
-    2.00 ( L4 L5 L10 L21 )
+    2.00 ( L1 L3 L21 )
   )
   Duesseldorf_Hannover (
-    19.00 ( L1 L2 L7 L13 L54 )
+    19.00 ( L1 L2 L7 L12 L52 )
   )
   Duesseldorf_Bielefeld (
     4.00 ( L1 L2 L7 L12 )
@@ -262,7 +262,7 @@ ROUTINGS NOS (
     2.00 ( L1 L2 L9 L56 )
   )
   Duesseldorf_Osnabrueck (
-    2.00 ( L1 L2 L7 L13 )
+    2.00 ( L1 L3 L20 L50 )
   )
   Duesseldorf_Kassel (
     2.00 ( L1 L2 L9 )
@@ -271,22 +271,22 @@ ROUTINGS NOS (
     33.00 ( L4 L6 L15 )
   )
   Duesseldorf_Darmstadt (
-    2.00 ( L4 L6 L16 L63 )
+    2.00 ( L4 L6 L15 L59 )
   )
   Duesseldorf_Mannheim (
     2.00 ( L4 L6 L15 L59 L62 )
   )
   Duesseldorf_Giessen (
-    2.00 ( L1 L2 L9 L57 )
+    2.00 ( L1 L2 L8 L19 )
   )
   Duesseldorf_Trier (
-    2.00 ( L4 L6 L17 )
+    2.00 ( L4 L5 L11 )
   )
   Duesseldorf_Fulda (
-    2.00 ( L4 L6 L15 L61 )
+    2.00 ( L1 L2 L9 L58 )
   )
   Duesseldorf_Saarbruecken (
-    2.00 ( L4 L6 L16 L65 )
+    2.00 ( L4 L5 L11 L68 )
   )
   Duesseldorf_Stuttgart (
     5.00 ( L4 L6 L16 L66 L71 )
@@ -301,19 +301,19 @@ ROUTINGS NOS (
     2.00 ( L4 L6 L16 L66 L75 )
   )
   Duesseldorf_Muenchen (
-    4.00 ( L1 L2 L9 L34 L35 L87 L82 )
+    4.00 ( L4 L6 L15 L61 L69 L87 L82 )
   )
   Duesseldorf_Augsburg (
-    2.00 ( L1 L2 L9 L34 L35 L84 )
+    2.00 ( L4 L6 L16 L66 L71 L72 L76 )
   )
   Duesseldorf_Nuernberg (
-    2.00 ( L1 L2 L9 L34 L33 L36 L86 )
+    2.00 ( L1 L2 L9 L34 L35 L87 )
   )
   Duesseldorf_Wuerzburg (
-    2.00 ( L4 L6 L14 L19 L67 L69 )
+    2.00 ( L1 L2 L9 L58 L69 )
   )
   Duesseldorf_Regensburg (
-    2.00 ( L1 L2 L9 L58 L69 L87 L88 )
+    2.00 ( L1 L2 L9 L34 L35 L87 L88 )
   )
   Koeln_Dortmund (
     13.00 ( L4 L1 L2 )
@@ -322,7 +322,7 @@ ROUTINGS NOS (
     10.00 ( L5 )
   )
   Koeln_Muenster (
-    2.00 ( L4 L1 L2 L7 )
+    2.00 ( L6 L14 L18 L12 )
   )
   Koeln_Koblenz (
     5.00 ( L6 )
@@ -331,7 +331,7 @@ ROUTINGS NOS (
     4.00 ( L6 L14 )
   )
   Koeln_Wesel (
-    2.00 ( L5 L10 )
+    2.00 ( L4 L1 L3 )
   )
   Koeln_Berlin (
     11.00 ( L6 L14 L18 L55 L41 L25 )
@@ -343,13 +343,13 @@ ROUTINGS NOS (
     2.00 ( L4 L1 L2 L9 L34 L31 )
   )
   Koeln_Erfurt (
-    2.00 ( L4 L1 L2 L9 L34 )
+    2.00 ( L6 L14 L19 L57 L34 )
   )
   Koeln_Chemnitz (
     2.00 ( L4 L1 L2 L9 L34 L33 )
   )
   Koeln_Schwerin (
-    2.00 ( L6 L14 L18 L52 L43 L39 )
+    2.00 ( L6 L14 L18 L55 L44 L39 )
   )
   Koeln_Magdeburg (
     2.00 ( L6 L14 L18 L55 L41 )
@@ -358,13 +358,13 @@ ROUTINGS NOS (
     5.00 ( L6 L14 L18 L55 L44 )
   )
   Koeln_Bremen (
-    2.00 ( L5 L10 L21 L49 L45 )
+    2.00 ( L4 L1 L3 L20 L45 )
   )
   Koeln_Kiel (
     2.00 ( L5 L10 L20 L45 L46 L51 L48 )
   )
   Koeln_Oldenburg (
-    2.00 ( L5 L10 L20 )
+    2.00 ( L4 L1 L3 L20 )
   )
   Koeln_Bremerhaven (
     2.00 ( L5 L10 L21 L49 L45 L46 )
@@ -382,7 +382,7 @@ ROUTINGS NOS (
     2.00 ( L6 L14 L18 L55 )
   )
   Koeln_Osnabrueck (
-    2.00 ( L5 L10 L21 L49 L50 )
+    2.00 ( L5 L10 L20 L50 )
   )
   Koeln_Kassel (
     2.00 ( L4 L1 L2 L9 )
@@ -403,13 +403,13 @@ ROUTINGS NOS (
     2.00 ( L6 L14 L19 )
   )
   Koeln_Trier (
-    5.00 ( L6 L17 )
+    5.00 ( L5 L11 )
   )
   Koeln_Fulda (
     2.00 ( L6 L15 L61 )
   )
   Koeln_Saarbruecken (
-    2.00 ( L6 L16 L65 )
+    2.00 ( L5 L11 L68 )
   )
   Koeln_Stuttgart (
     7.00 ( L6 L16 L66 L71 )
@@ -436,7 +436,7 @@ ROUTINGS NOS (
     2.00 ( L6 L16 L66 L75 L77 L78 )
   )
   Koeln_Nuernberg (
-    3.00 ( L6 L14 L19 L67 L69 L87 )
+    3.00 ( L6 L15 L61 L69 L87 )
   )
   Koeln_Bayreuth (
     2.00 ( L4 L1 L2 L9 L34 L33 L36 )
@@ -454,7 +454,7 @@ ROUTINGS NOS (
     6.00 ( L7 )
   )
   Dortmund_Koblenz (
-    2.00 ( L2 L1 L4 L6 )
+    2.00 ( L8 L14 )
   )
   Dortmund_Siegen (
     5.00 ( L8 )
@@ -463,13 +463,13 @@ ROUTINGS NOS (
     2.00 ( L2 L3 )
   )
   Dortmund_Berlin (
-    2.00 ( L9 L56 L41 L25 )
+    2.00 ( L9 L34 L31 L23 )
   )
   Dortmund_Leipzig (
     5.00 ( L9 L34 L28 )
   )
   Dortmund_Dresden (
-    2.00 ( L9 L34 L31 )
+    2.00 ( L9 L34 L33 L32 )
   )
   Dortmund_Erfurt (
     2.00 ( L9 L34 )
@@ -484,34 +484,34 @@ ROUTINGS NOS (
     2.00 ( L9 L56 L41 )
   )
   Dortmund_Greifswald (
-    2.00 ( L9 L56 L41 L37 L38 )
+    2.00 ( L9 L56 L44 L39 L38 )
   )
   Dortmund_Hamburg (
     3.00 ( L9 L56 L44 )
   )
   Dortmund_Bremen (
-    2.00 ( L7 L13 L50 L45 )
+    2.00 ( L2 L3 L20 L45 )
   )
   Dortmund_Kiel (
     2.00 ( L9 L56 L44 L42 )
   )
   Dortmund_Oldenburg (
-    2.00 ( L7 L13 L50 )
+    2.00 ( L2 L3 L20 )
   )
   Dortmund_Flensburg (
     2.00 ( L9 L56 L44 L42 L48 )
   )
   Dortmund_Bremerhaven (
-    2.00 ( L2 L3 L20 L45 L46 )
+    2.00 ( L7 L13 L54 L47 L46 )
   )
   Dortmund_Norden (
     2.00 ( L2 L3 L21 )
   )
   Dortmund_Hannover (
-    15.00 ( L9 L56 L53 )
+    15.00 ( L7 L12 L52 )
   )
   Dortmund_Bielefeld (
-    8.00 ( L7 L12 )
+    8.00 ( L8 L18 )
   )
   Dortmund_Braunschweig (
     2.00 ( L9 L56 )
@@ -523,10 +523,10 @@ ROUTINGS NOS (
     2.00 ( L9 )
   )
   Dortmund_Frankfurt (
-    6.00 ( L8 L19 L60 )
+    6.00 ( L9 L58 L61 )
   )
   Dortmund_Darmstadt (
-    2.00 ( L8 L14 L15 L59 )
+    2.00 ( L8 L19 L60 L59 )
   )
   Dortmund_Mannheim (
     2.00 ( L8 L19 L60 L59 L62 )
@@ -538,7 +538,7 @@ ROUTINGS NOS (
     2.00 ( L9 L58 )
   )
   Dortmund_Saarbruecken (
-    2.00 ( L8 L14 L16 L65 )
+    2.00 ( L8 L14 L16 L66 L70 )
   )
   Dortmund_Stuttgart (
     2.00 ( L9 L34 L35 L74 )
@@ -547,25 +547,25 @@ ROUTINGS NOS (
     2.00 ( L8 L14 L16 L66 )
   )
   Dortmund_Ulm (
-    2.00 ( L9 L58 L69 L84 L76 )
+    2.00 ( L9 L34 L35 L84 L76 )
   )
   Dortmund_Freiburg (
     2.00 ( L8 L14 L16 L66 L75 )
   )
   Dortmund_Muenchen (
-    2.00 ( L9 L58 L69 L84 L79 )
+    2.00 ( L9 L58 L69 L87 L82 )
   )
   Dortmund_Augsburg (
-    2.00 ( L9 L58 L69 L84 )
+    2.00 ( L9 L34 L35 L84 )
   )
   Dortmund_Nuernberg (
-    2.00 ( L9 L34 L33 L36 L86 )
+    2.00 ( L9 L34 L35 L87 )
   )
   Dortmund_Wuerzburg (
-    2.00 ( L9 L58 L69 )
+    2.00 ( L9 L34 L35 )
   )
   Aachen_Muenster (
-    2.00 ( L10 L20 L50 L13 )
+    2.00 ( L10 L3 L2 L7 )
   )
   Aachen_Koblenz (
     2.00 ( L11 L17 )
@@ -574,7 +574,7 @@ ROUTINGS NOS (
     2.00 ( L10 )
   )
   Aachen_Berlin (
-    2.00 ( L10 L3 L2 L9 L56 L41 L25 )
+    2.00 ( L11 L17 L14 L18 L55 L41 L25 )
   )
   Aachen_Dresden (
     2.00 ( L10 L3 L2 L9 L34 L31 )
@@ -583,10 +583,10 @@ ROUTINGS NOS (
     2.00 ( L10 L3 L2 L9 L34 )
   )
   Aachen_Hamburg (
-    2.00 ( L10 L21 L49 L45 L47 L43 )
+    2.00 ( L10 L20 L50 L54 L43 )
   )
   Aachen_Bremerhaven (
-    2.00 ( L10 L20 L45 L46 )
+    2.00 ( L10 L21 L49 L45 L46 )
   )
   Aachen_Norden (
     2.00 ( L10 L21 )
@@ -595,16 +595,16 @@ ROUTINGS NOS (
     2.00 ( L10 L21 L49 L50 )
   )
   Aachen_Frankfurt (
-    3.00 ( L11 L17 L15 )
+    3.00 ( L5 L6 L15 )
   )
   Aachen_Kaiserslautern (
-    2.00 ( L11 L68 L65 )
+    2.00 ( L11 L17 L16 )
   )
   Aachen_Trier (
     2.00 ( L11 )
   )
   Aachen_Fulda (
-    2.00 ( L11 L17 L15 L61 )
+    2.00 ( L5 L6 L15 L61 )
   )
   Aachen_Saarbruecken (
     2.00 ( L11 L68 )
@@ -616,13 +616,13 @@ ROUTINGS NOS (
     3.00 ( L11 L68 L70 L75 )
   )
   Aachen_Nuernberg (
-    2.00 ( L11 L17 L15 L61 L69 L87 )
+    2.00 ( L11 L68 L70 L71 L74 L87 )
   )
   Muenster_Siegen (
-    2.00 ( L7 L8 )
+    2.00 ( L12 L18 )
   )
   Muenster_Wesel (
-    2.00 ( L13 L50 L20 )
+    2.00 ( L7 L2 L3 )
   )
   Muenster_Berlin (
     2.00 ( L12 L55 L41 L25 )
@@ -634,16 +634,16 @@ ROUTINGS NOS (
     2.00 ( L13 L54 L43 )
   )
   Muenster_Bremen (
-    2.00 ( L13 L50 L45 )
+    2.00 ( L13 L54 L47 )
   )
   Muenster_Bremerhaven (
-    2.00 ( L13 L50 L45 L46 )
+    2.00 ( L13 L54 L47 L46 )
   )
   Muenster_Norden (
     2.00 ( L13 L50 L49 )
   )
   Muenster_Hannover (
-    2.00 ( L12 L52 )
+    2.00 ( L13 L54 )
   )
   Muenster_Bielefeld (
     5.00 ( L12 )
@@ -655,43 +655,43 @@ ROUTINGS NOS (
     3.00 ( L7 L9 )
   )
   Muenster_Frankfurt (
-    3.00 ( L7 L8 L19 L60 )
+    3.00 ( L12 L18 L19 L60 )
   )
   Muenster_Fulda (
-    2.00 ( L12 L18 L19 L67 )
+    2.00 ( L7 L9 L58 )
   )
   Muenster_Konstanz (
-    2.00 ( L7 L9 L58 L69 L74 L73 )
+    2.00 ( L7 L9 L34 L35 L74 L73 )
   )
   Muenster_Nuernberg (
-    2.00 ( L7 L9 L34 L33 L36 L86 )
+    2.00 ( L7 L9 L58 L69 L87 )
   )
   Koblenz_Siegen (
     2.00 ( L14 )
   )
   Koblenz_Berlin (
-    2.00 ( L14 L19 L57 L34 L28 L22 )
+    2.00 ( L14 L18 L55 L41 L25 )
   )
   Koblenz_Dresden (
     2.00 ( L14 L18 L55 L41 L29 L27 )
   )
   Koblenz_Hamburg (
-    2.00 ( L14 L18 L55 L44 )
+    2.00 ( L14 L18 L52 L43 )
   )
   Koblenz_Bremerhaven (
-    2.00 ( L17 L11 L10 L20 L45 L46 )
+    2.00 ( L14 L18 L52 L47 L46 )
   )
   Koblenz_Norden (
-    2.00 ( L6 L5 L10 L21 )
+    2.00 ( L17 L11 L10 L21 )
   )
   Koblenz_Bielefeld (
     2.00 ( L14 L18 )
   )
   Koblenz_Osnabrueck (
-    2.00 ( L14 L8 L7 L13 )
+    2.00 ( L14 L18 L12 L13 )
   )
   Koblenz_Kassel (
-    2.00 ( L14 L18 L55 L56 )
+    2.00 ( L14 L8 L9 )
   )
   Koblenz_Frankfurt (
     2.00 ( L15 )
@@ -712,13 +712,13 @@ ROUTINGS NOS (
     2.00 ( L17 )
   )
   Koblenz_Fulda (
-    2.00 ( L15 L61 )
+    2.00 ( L14 L19 L67 )
   )
   Koblenz_Saarbruecken (
-    2.00 ( L16 L65 )
+    2.00 ( L16 L66 L70 )
   )
   Koblenz_Konstanz (
-    2.00 ( L16 L66 L71 L73 )
+    2.00 ( L16 L66 L75 L77 )
   )
   Koblenz_Wuerzburg (
     2.00 ( L15 L61 L69 )
@@ -727,10 +727,10 @@ ROUTINGS NOS (
     2.00 ( L18 L55 L41 L25 )
   )
   Siegen_Hamburg (
-    2.00 ( L18 L52 L43 )
+    2.00 ( L18 L55 L44 )
   )
   Siegen_Bremerhaven (
-    2.00 ( L8 L7 L13 L50 L45 L46 )
+    2.00 ( L18 L52 L47 L46 )
   )
   Siegen_Osnabrueck (
     2.00 ( L18 L12 L13 )
@@ -739,7 +739,7 @@ ROUTINGS NOS (
     2.00 ( L19 L60 )
   )
   Siegen_Mannheim (
-    2.00 ( L14 L15 L59 L62 )
+    2.00 ( L19 L60 L59 L62 )
   )
   Siegen_Giessen (
     2.00 ( L19 )
@@ -751,31 +751,31 @@ ROUTINGS NOS (
     2.00 ( L14 L17 L68 )
   )
   Siegen_Konstanz (
-    2.00 ( L14 L16 L66 L71 L73 )
+    2.00 ( L19 L67 L69 L74 L73 )
   )
   Siegen_Nuernberg (
-    2.00 ( L19 L67 L69 L87 )
+    2.00 ( L8 L9 L34 L35 L87 )
   )
   Wesel_Berlin (
-    2.00 ( L20 L45 L47 L53 L41 L25 )
+    2.00 ( L3 L2 L9 L34 L31 L23 )
   )
   Wesel_Hamburg (
-    2.00 ( L20 L45 L47 L43 )
+    2.00 ( L20 L50 L54 L43 )
   )
   Wesel_Bremerhaven (
-    2.00 ( L20 L45 L46 )
+    2.00 ( L21 L49 L45 L46 )
   )
   Wesel_Norden (
-    2.00 ( L21 )
+    2.00 ( L20 L49 )
   )
   Wesel_Bielefeld (
-    2.00 ( L20 L50 L13 L12 )
+    2.00 ( L3 L2 L7 L12 )
   )
   Wesel_Osnabrueck (
     2.00 ( L20 L50 )
   )
   Wesel_Frankfurt (
-    2.00 ( L10 L11 L17 L15 )
+    2.00 ( L3 L1 L4 L6 L15 )
   )
   Wesel_Fulda (
     2.00 ( L3 L2 L9 L58 )
@@ -784,7 +784,7 @@ ROUTINGS NOS (
     2.00 ( L10 L11 L68 )
   )
   Wesel_Konstanz (
-    2.00 ( L10 L11 L68 L70 L75 L77 )
+    2.00 ( L3 L2 L9 L34 L35 L74 L73 )
   )
   Berlin_Leipzig (
     20.00 ( L22 )
@@ -793,7 +793,7 @@ ROUTINGS NOS (
     11.00 ( L23 )
   )
   Berlin_Erfurt (
-    3.00 ( L22 L28 )
+    3.00 ( L23 L31 )
   )
   Berlin_Chemnitz (
     2.00 ( L23 L32 )
@@ -802,7 +802,7 @@ ROUTINGS NOS (
     3.00 ( L24 )
   )
   Berlin_Magdeburg (
-    7.00 ( L22 L29 )
+    7.00 ( L25 )
   )
   Berlin_Greifswald (
     4.00 ( L24 L38 )
@@ -814,10 +814,10 @@ ROUTINGS NOS (
     2.00 ( L24 L39 L43 L47 )
   )
   Berlin_Kiel (
-    2.00 ( L24 L40 )
+    2.00 ( L24 L39 L42 )
   )
   Berlin_Oldenburg (
-    2.00 ( L24 L39 L43 L47 L45 )
+    2.00 ( L24 L39 L43 L54 L50 )
   )
   Berlin_Bremerhaven (
     2.00 ( L24 L39 L42 L48 L51 )
@@ -829,46 +829,46 @@ ROUTINGS NOS (
     2.00 ( L25 L41 L55 )
   )
   Berlin_Braunschweig (
-    2.00 ( L25 L41 )
+    2.00 ( L22 L29 L41 )
   )
   Berlin_Osnabrueck (
-    2.00 ( L24 L37 L41 L53 L54 )
+    2.00 ( L24 L39 L43 L54 )
   )
   Berlin_Kassel (
-    2.00 ( L25 L41 L56 )
+    2.00 ( L22 L28 L34 )
   )
   Berlin_Frankfurt (
     16.00 ( L25 L41 L56 L57 L60 )
   )
   Berlin_Darmstadt (
-    2.00 ( L22 L28 L34 L58 L61 L59 )
+    2.00 ( L25 L41 L56 L57 L60 L59 )
   )
   Berlin_Mannheim (
-    2.00 ( L23 L31 L35 L74 L71 L64 )
+    2.00 ( L22 L28 L35 L74 L71 L64 )
   )
   Berlin_Kaiserslautern (
-    2.00 ( L22 L28 L35 L74 L71 L66 )
+    2.00 ( L25 L41 L55 L18 L14 L16 )
   )
   Berlin_Giessen (
-    2.00 ( L23 L31 L34 L57 )
+    2.00 ( L25 L41 L56 L57 )
   )
   Berlin_Trier (
     2.00 ( L25 L41 L55 L18 L14 L17 )
   )
   Berlin_Fulda (
-    2.00 ( L25 L41 L56 L58 )
+    2.00 ( L22 L28 L34 L58 )
   )
   Berlin_Saarbruecken (
-    2.00 ( L25 L41 L55 L18 L14 L16 L65 )
+    2.00 ( L23 L31 L35 L74 L71 L70 )
   )
   Berlin_Stuttgart (
-    3.00 ( L22 L28 L35 L74 )
+    3.00 ( L23 L31 L35 L74 )
   )
   Berlin_Karlsruhe (
     2.00 ( L22 L28 L35 L74 L71 )
   )
   Berlin_Ulm (
-    2.00 ( L22 L28 L35 L74 L72 )
+    2.00 ( L22 L28 L35 L84 L76 )
   )
   Berlin_Konstanz (
     2.00 ( L22 L30 L86 L82 L80 L78 )
@@ -877,16 +877,16 @@ ROUTINGS NOS (
     2.00 ( L22 L28 L35 L74 L73 L77 )
   )
   Berlin_Muenchen (
-    4.00 ( L22 L30 L86 L82 )
+    4.00 ( L23 L32 L36 L86 L82 )
   )
   Berlin_Augsburg (
     2.00 ( L22 L28 L35 L84 )
   )
   Berlin_Passau (
-    2.00 ( L22 L30 L86 L82 L81 )
+    2.00 ( L23 L32 L36 L86 L82 L81 )
   )
   Berlin_Nuernberg (
-    3.00 ( L22 L30 L86 )
+    3.00 ( L23 L32 L36 L86 )
   )
   Berlin_Bayreuth (
     2.00 ( L23 L32 L36 )
@@ -925,7 +925,7 @@ ROUTINGS NOS (
     2.00 ( L29 L41 )
   )
   Leipzig_Frankfurt (
-    4.00 ( L28 L34 L58 L61 )
+    4.00 ( L29 L41 L56 L57 L60 )
   )
   Leipzig_Darmstadt (
     2.00 ( L28 L34 L57 L60 L59 )
@@ -934,52 +934,52 @@ ROUTINGS NOS (
     2.00 ( L28 L35 L74 L71 L64 )
   )
   Leipzig_Stuttgart (
-    2.00 ( L30 L86 L87 L74 )
+    2.00 ( L28 L35 L74 )
   )
   Leipzig_Karlsruhe (
     2.00 ( L28 L35 L74 L71 )
   )
   Leipzig_Ulm (
-    2.00 ( L30 L86 L82 L79 L76 )
+    2.00 ( L28 L35 L84 L76 )
   )
   Leipzig_Muenchen (
     3.00 ( L30 L86 L82 )
   )
   Leipzig_Augsburg (
-    2.00 ( L30 L86 L82 L79 )
+    2.00 ( L28 L35 L84 )
   )
   Leipzig_Nuernberg (
     9.00 ( L30 L86 )
   )
   Leipzig_Wuerzburg (
-    2.00 ( L27 L31 L35 )
+    2.00 ( L28 L35 )
   )
   Dresden_Erfurt (
-    2.00 ( L31 )
+    2.00 ( L27 L28 )
   )
   Dresden_Chemnitz (
     4.00 ( L32 )
   )
   Dresden_Schwerin (
-    2.00 ( L23 L24 )
+    2.00 ( L27 L29 L37 )
   )
   Dresden_Magdeburg (
     2.00 ( L27 L29 )
   )
   Dresden_Greifswald (
-    2.00 ( L23 L24 L38 )
+    2.00 ( L27 L29 L37 L38 )
   )
   Dresden_Hamburg (
-    2.00 ( L23 L24 L39 )
+    2.00 ( L27 L29 L37 L39 )
   )
   Dresden_Bremen (
     2.00 ( L27 L29 L41 L53 L47 )
   )
   Dresden_Kiel (
-    2.00 ( L23 L24 L40 )
+    2.00 ( L27 L29 L41 L44 L42 )
   )
   Dresden_Norden (
-    2.00 ( L27 L29 L41 L53 L47 L45 L49 )
+    2.00 ( L27 L29 L41 L53 L54 L50 L49 )
   )
   Dresden_Hannover (
     2.00 ( L27 L29 L41 L53 )
@@ -991,10 +991,10 @@ ROUTINGS NOS (
     2.00 ( L27 L29 L41 )
   )
   Dresden_Kassel (
-    2.00 ( L32 L33 L34 )
+    2.00 ( L31 L34 )
   )
   Dresden_Frankfurt (
-    2.00 ( L31 L34 L57 L60 )
+    2.00 ( L31 L34 L58 L61 )
   )
   Dresden_Darmstadt (
     2.00 ( L31 L34 L57 L60 L59 )
@@ -1003,10 +1003,10 @@ ROUTINGS NOS (
     2.00 ( L31 L35 L74 L71 L64 )
   )
   Dresden_Trier (
-    2.00 ( L32 L33 L34 L57 L19 L14 L17 )
+    2.00 ( L31 L34 L9 L8 L14 L17 )
   )
   Dresden_Stuttgart (
-    2.00 ( L32 L33 L35 L74 )
+    2.00 ( L31 L35 L74 )
   )
   Dresden_Karlsruhe (
     2.00 ( L31 L35 L74 L71 )
@@ -1033,28 +1033,28 @@ ROUTINGS NOS (
     2.00 ( L32 L36 )
   )
   Dresden_Wuerzburg (
-    2.00 ( L31 L35 )
+    2.00 ( L32 L33 L35 )
   )
   Dresden_Regensburg (
-    2.00 ( L27 L30 L86 L88 )
+    2.00 ( L32 L36 L86 L88 )
   )
   Erfurt_Chemnitz (
-    2.00 ( L33 )
+    2.00 ( L28 L30 L36 )
   )
   Erfurt_Schwerin (
-    2.00 ( L31 L23 L24 )
+    2.00 ( L28 L29 L37 )
   )
   Erfurt_Magdeburg (
-    6.00 ( L34 L56 L41 )
+    6.00 ( L28 L29 )
   )
   Erfurt_Hamburg (
-    2.00 ( L31 L23 L24 L39 )
+    2.00 ( L34 L56 L44 )
   )
   Erfurt_Bremen (
     2.00 ( L34 L56 L53 L47 )
   )
   Erfurt_Kiel (
-    2.00 ( L28 L29 L37 L40 )
+    2.00 ( L34 L56 L44 L42 )
   )
   Erfurt_Hannover (
     2.00 ( L34 L56 L53 )
@@ -1069,10 +1069,10 @@ ROUTINGS NOS (
     2.00 ( L34 )
   )
   Erfurt_Frankfurt (
-    5.00 ( L34 L57 L60 )
+    5.00 ( L35 L69 L61 )
   )
   Erfurt_Darmstadt (
-    2.00 ( L35 L69 L61 L59 )
+    2.00 ( L34 L57 L60 L59 )
   )
   Erfurt_Mannheim (
     2.00 ( L35 L74 L71 L64 )
@@ -1105,25 +1105,25 @@ ROUTINGS NOS (
     2.00 ( L35 )
   )
   Chemnitz_Schwerin (
-    2.00 ( L36 L30 L22 L24 )
+    2.00 ( L32 L27 L29 L37 )
   )
   Chemnitz_Magdeburg (
     2.00 ( L36 L30 L29 )
   )
   Chemnitz_Hamburg (
-    2.00 ( L32 L23 L24 L39 )
+    2.00 ( L33 L34 L56 L44 )
   )
   Chemnitz_Hannover (
-    2.00 ( L32 L27 L29 L41 L53 )
+    2.00 ( L33 L34 L56 L53 )
   )
   Chemnitz_Bielefeld (
-    2.00 ( L32 L27 L29 L41 L55 )
+    2.00 ( L33 L34 L56 L55 )
   )
   Chemnitz_Braunschweig (
-    2.00 ( L32 L27 L29 L41 )
+    2.00 ( L33 L34 L56 )
   )
   Chemnitz_Frankfurt (
-    2.00 ( L33 L35 L69 L61 )
+    2.00 ( L33 L34 L57 L60 )
   )
   Chemnitz_Mannheim (
     2.00 ( L33 L35 L74 L71 L64 )
@@ -1141,7 +1141,7 @@ ROUTINGS NOS (
     2.00 ( L36 L86 L82 )
   )
   Chemnitz_Augsburg (
-    2.00 ( L36 L86 L82 L79 )
+    2.00 ( L33 L35 L84 )
   )
   Chemnitz_Nuernberg (
     2.00 ( L36 L86 )
@@ -1165,7 +1165,7 @@ ROUTINGS NOS (
     2.00 ( L39 L43 L47 )
   )
   Schwerin_Kiel (
-    3.00 ( L40 )
+    3.00 ( L39 L42 )
   )
   Schwerin_Hannover (
     2.00 ( L39 L43 )
@@ -1174,40 +1174,40 @@ ROUTINGS NOS (
     2.00 ( L37 L41 L55 )
   )
   Schwerin_Frankfurt (
-    2.00 ( L39 L44 L56 L57 L60 )
+    2.00 ( L39 L44 L56 L58 L61 )
   )
   Schwerin_Mannheim (
     2.00 ( L37 L41 L56 L57 L60 L59 L62 )
   )
   Schwerin_Stuttgart (
-    2.00 ( L24 L22 L28 L35 L74 )
+    2.00 ( L37 L29 L28 L35 L74 )
   )
   Schwerin_Karlsruhe (
     2.00 ( L37 L29 L28 L35 L74 L71 )
   )
   Schwerin_Muenchen (
-    2.00 ( L24 L22 L30 L86 L82 )
+    2.00 ( L37 L29 L30 L86 L82 )
   )
   Schwerin_Augsburg (
     2.00 ( L37 L29 L28 L35 L84 )
   )
   Schwerin_Nuernberg (
-    2.00 ( L24 L22 L30 L86 )
+    2.00 ( L37 L29 L30 L86 )
   )
   Schwerin_Wuerzburg (
-    2.00 ( L24 L23 L31 L35 )
+    2.00 ( L37 L29 L28 L35 )
   )
   Magdeburg_Greifswald (
     2.00 ( L37 L38 )
   )
   Magdeburg_Hamburg (
-    2.00 ( L37 L39 )
+    2.00 ( L41 L44 )
   )
   Magdeburg_Bremen (
-    2.00 ( L41 L53 L47 )
+    2.00 ( L41 L44 L43 L47 )
   )
   Magdeburg_Kiel (
-    2.00 ( L37 L40 )
+    2.00 ( L37 L39 L42 )
   )
   Magdeburg_Hannover (
     2.00 ( L41 L53 )
@@ -1249,10 +1249,10 @@ ROUTINGS NOS (
     2.00 ( L38 L39 )
   )
   Greifswald_Bremen (
-    2.00 ( L38 L40 L48 L51 L46 )
+    2.00 ( L38 L39 L42 L48 L51 L46 )
   )
   Greifswald_Kiel (
-    2.00 ( L38 L40 )
+    2.00 ( L38 L39 L42 )
   )
   Greifswald_Hannover (
     2.00 ( L38 L39 L43 )
@@ -1276,7 +1276,7 @@ ROUTINGS NOS (
     2.00 ( L43 L54 L50 )
   )
   Hamburg_Flensburg (
-    3.00 ( L39 L40 L48 )
+    3.00 ( L42 L48 )
   )
   Hamburg_Bremerhaven (
     3.00 ( L42 L48 L51 )
@@ -1303,7 +1303,7 @@ ROUTINGS NOS (
     11.00 ( L44 L56 L58 L61 )
   )
   Hamburg_Darmstadt (
-    2.00 ( L43 L53 L56 L57 L60 L59 )
+    2.00 ( L44 L56 L57 L60 L59 )
   )
   Hamburg_Mannheim (
     2.00 ( L44 L56 L57 L60 L59 L62 )
@@ -1315,34 +1315,34 @@ ROUTINGS NOS (
     2.00 ( L44 L56 L58 )
   )
   Hamburg_Saarbruecken (
-    2.00 ( L43 L52 L18 L14 L16 L65 )
+    2.00 ( L44 L55 L18 L14 L17 L68 )
   )
   Hamburg_Stuttgart (
-    3.00 ( L44 L56 L58 L69 L74 )
+    3.00 ( L44 L56 L34 L35 L74 )
   )
   Hamburg_Karlsruhe (
-    2.00 ( L44 L55 L18 L14 L16 L66 )
+    2.00 ( L43 L52 L18 L14 L16 L66 )
   )
   Hamburg_Ulm (
-    2.00 ( L44 L56 L34 L35 L74 L72 )
+    2.00 ( L44 L56 L34 L35 L84 L76 )
   )
   Hamburg_Freiburg (
     2.00 ( L44 L56 L58 L69 L74 L73 L77 )
   )
   Hamburg_Muenchen (
-    6.00 ( L44 L41 L29 L30 L86 L82 )
+    6.00 ( L44 L56 L58 L69 L84 L79 )
   )
   Hamburg_Augsburg (
-    2.00 ( L44 L56 L58 L69 L84 )
+    2.00 ( L44 L56 L34 L35 L84 )
   )
   Hamburg_Nuernberg (
-    2.00 ( L39 L24 L22 L30 L86 )
+    2.00 ( L44 L56 L34 L35 L87 )
   )
   Hamburg_Wuerzburg (
     2.00 ( L44 L56 L34 L35 )
   )
   Hamburg_Regensburg (
-    2.00 ( L39 L24 L22 L30 L86 L88 )
+    2.00 ( L44 L56 L58 L69 L87 L88 )
   )
   Bremen_Kiel (
     2.00 ( L46 L51 L48 )
@@ -1363,10 +1363,10 @@ ROUTINGS NOS (
     11.00 ( L47 )
   )
   Bremen_Bielefeld (
-    2.00 ( L45 L50 L54 L52 )
+    2.00 ( L47 L54 L13 L12 )
   )
   Bremen_Braunschweig (
-    2.00 ( L45 L50 L13 L12 L55 )
+    2.00 ( L47 L53 )
   )
   Bremen_Osnabrueck (
     2.00 ( L47 L54 )
@@ -1375,7 +1375,7 @@ ROUTINGS NOS (
     2.00 ( L47 L53 L56 )
   )
   Bremen_Frankfurt (
-    2.00 ( L47 L53 L56 L58 L61 )
+    2.00 ( L47 L52 L18 L19 L60 )
   )
   Bremen_Darmstadt (
     2.00 ( L47 L52 L18 L19 L60 L59 )
@@ -1387,25 +1387,25 @@ ROUTINGS NOS (
     2.00 ( L47 L52 L18 L19 )
   )
   Bremen_Trier (
-    2.00 ( L47 L52 L18 L14 L17 )
+    2.00 ( L45 L49 L21 L10 L11 )
   )
   Bremen_Stuttgart (
-    2.00 ( L45 L20 L10 L11 L68 L70 L71 )
+    2.00 ( L47 L53 L56 L58 L69 L74 )
   )
   Bremen_Karlsruhe (
-    2.00 ( L45 L20 L10 L11 L68 L70 )
+    2.00 ( L47 L52 L18 L14 L16 L66 )
   )
   Bremen_Muenchen (
-    2.00 ( L47 L53 L41 L29 L30 L86 L82 )
+    2.00 ( L47 L52 L18 L19 L67 L69 L84 L79 )
   )
   Bremen_Augsburg (
-    2.00 ( L47 L53 L56 L58 L69 L84 )
+    2.00 ( L47 L53 L56 L34 L35 L84 )
   )
   Bremen_Nuernberg (
     2.00 ( L47 L53 L41 L29 L30 L86 )
   )
   Bremen_Wuerzburg (
-    2.00 ( L47 L53 L56 L58 L69 )
+    2.00 ( L47 L53 L56 L34 L35 )
   )
   Kiel_Oldenburg (
     2.00 ( L48 L51 L46 L45 )
@@ -1420,43 +1420,43 @@ ROUTINGS NOS (
     2.00 ( L42 L43 )
   )
   Kiel_Bielefeld (
-    2.00 ( L40 L39 L44 L55 )
+    2.00 ( L42 L44 L55 )
   )
   Kiel_Braunschweig (
     2.00 ( L42 L44 )
   )
   Kiel_Kassel (
-    2.00 ( L40 L37 L41 L56 )
+    2.00 ( L42 L44 L56 )
   )
   Kiel_Frankfurt (
-    2.00 ( L40 L37 L41 L56 L57 L60 )
+    2.00 ( L42 L44 L56 L57 L60 )
   )
   Kiel_Darmstadt (
     2.00 ( L42 L44 L56 L57 L60 L59 )
   )
   Kiel_Mannheim (
-    2.00 ( L40 L37 L41 L56 L57 L60 L59 L62 )
+    2.00 ( L42 L44 L56 L57 L60 L59 L62 )
   )
   Kiel_Stuttgart (
-    2.00 ( L40 L24 L22 L28 L35 L74 )
+    2.00 ( L42 L44 L56 L34 L35 L74 )
   )
   Kiel_Karlsruhe (
-    2.00 ( L40 L37 L29 L28 L35 L74 L71 )
+    2.00 ( L42 L44 L55 L18 L14 L16 L66 )
   )
   Kiel_Muenchen (
-    2.00 ( L40 L24 L22 L30 L86 L82 )
+    2.00 ( L42 L44 L56 L34 L35 L84 L79 )
   )
   Kiel_Augsburg (
-    2.00 ( L40 L37 L29 L28 L35 L84 )
+    2.00 ( L42 L44 L56 L58 L69 L84 )
   )
   Kiel_Nuernberg (
-    2.00 ( L40 L24 L23 L32 L36 L86 )
+    2.00 ( L42 L44 L56 L58 L69 L87 )
   )
   Kiel_Bayreuth (
-    2.00 ( L40 L24 L22 L30 )
+    2.00 ( L42 L44 L41 L29 L30 )
   )
   Kiel_Wuerzburg (
-    2.00 ( L40 L24 L22 L28 L35 )
+    2.00 ( L42 L44 L56 L34 L35 )
   )
   Oldenburg_Bremerhaven (
     2.00 ( L45 L46 )
@@ -1465,7 +1465,7 @@ ROUTINGS NOS (
     2.00 ( L49 )
   )
   Oldenburg_Hannover (
-    2.00 ( L45 L47 )
+    2.00 ( L50 L54 )
   )
   Oldenburg_Bielefeld (
     2.00 ( L50 L13 L12 )
@@ -1474,13 +1474,13 @@ ROUTINGS NOS (
     2.00 ( L50 )
   )
   Oldenburg_Frankfurt (
-    2.00 ( L20 L10 L5 L6 L15 )
+    2.00 ( L50 L13 L12 L18 L19 L60 )
   )
   Oldenburg_Stuttgart (
     2.00 ( L20 L10 L11 L68 L70 L71 )
   )
   Oldenburg_Muenchen (
-    2.00 ( L45 L47 L53 L41 L29 L30 L86 L82 )
+    2.00 ( L20 L3 L2 L9 L34 L35 L84 L79 )
   )
   Flensburg_Bremerhaven (
     2.00 ( L51 )
@@ -1495,16 +1495,16 @@ ROUTINGS NOS (
     5.00 ( L48 L42 L44 L56 L57 L60 )
   )
   Bremerhaven_Hannover (
-    2.00 ( L51 L48 L42 L43 )
+    2.00 ( L46 L47 )
   )
   Bremerhaven_Bielefeld (
-    2.00 ( L46 L47 L52 )
+    2.00 ( L51 L48 L42 L44 L55 )
   )
   Bremerhaven_Frankfurt (
     2.00 ( L51 L48 L42 L44 L56 L57 L60 )
   )
   Norden_Hannover (
-    2.00 ( L49 L45 L47 )
+    2.00 ( L49 L50 L54 )
   )
   Norden_Bielefeld (
     2.00 ( L49 L50 L13 L12 )
@@ -1513,19 +1513,19 @@ ROUTINGS NOS (
     2.00 ( L49 L50 )
   )
   Norden_Frankfurt (
-    2.00 ( L21 L10 L5 L6 L15 )
+    2.00 ( L21 L3 L1 L4 L6 L15 )
   )
   Norden_Saarbruecken (
     2.00 ( L21 L10 L11 L68 )
   )
   Norden_Konstanz (
-    2.00 ( L21 L10 L11 L68 L70 L75 L77 )
+    2.00 ( L21 L3 L2 L9 L34 L35 L74 L73 )
   )
   Norden_Muenchen (
-    2.00 ( L49 L45 L47 L53 L41 L29 L30 L86 L82 )
+    2.00 ( L21 L3 L2 L9 L58 L69 L84 L79 )
   )
   Norden_Passau (
-    2.00 ( L21 L10 L11 L68 L70 L71 L72 L76 L79 L81 )
+    2.00 ( L21 L3 L2 L9 L58 L69 L84 L79 L81 )
   )
   Hannover_Bielefeld (
     25.00 ( L52 )
@@ -1543,10 +1543,10 @@ ROUTINGS NOS (
     49.00 ( L52 L18 L19 L60 )
   )
   Hannover_Darmstadt (
-    2.00 ( L53 L56 L58 L61 L59 )
+    2.00 ( L52 L18 L19 L60 L59 )
   )
   Hannover_Mannheim (
-    2.00 ( L52 L18 L14 L15 L59 L62 )
+    2.00 ( L52 L18 L19 L60 L59 L62 )
   )
   Hannover_Giessen (
     2.00 ( L52 L18 L19 )
@@ -1555,10 +1555,10 @@ ROUTINGS NOS (
     2.00 ( L52 L18 L14 L17 )
   )
   Hannover_Fulda (
-    2.00 ( L53 L55 L18 L19 L67 )
+    2.00 ( L53 L56 L58 )
   )
   Hannover_Saarbruecken (
-    2.00 ( L52 L18 L14 L16 L65 )
+    2.00 ( L52 L18 L14 L17 L68 )
   )
   Hannover_Stuttgart (
     2.00 ( L53 L56 L58 L69 L74 )
@@ -1567,7 +1567,7 @@ ROUTINGS NOS (
     2.00 ( L52 L18 L14 L16 L66 )
   )
   Hannover_Ulm (
-    2.00 ( L53 L56 L58 L69 L74 L72 )
+    2.00 ( L52 L18 L19 L67 L69 L84 L76 )
   )
   Hannover_Konstanz (
     2.00 ( L53 L56 L34 L35 L74 L73 )
@@ -1576,16 +1576,16 @@ ROUTINGS NOS (
     2.00 ( L52 L18 L14 L16 L66 L75 )
   )
   Hannover_Muenchen (
-    2.00 ( L53 L41 L29 L30 L86 L82 )
+    2.00 ( L53 L56 L34 L35 L84 L79 )
   )
   Hannover_Augsburg (
-    2.00 ( L53 L56 L34 L35 L84 )
+    2.00 ( L52 L18 L19 L67 L69 L84 )
   )
   Hannover_Nuernberg (
     4.00 ( L53 L41 L29 L30 L86 )
   )
   Hannover_Wuerzburg (
-    2.00 ( L53 L56 L58 L69 )
+    2.00 ( L53 L56 L34 L35 )
   )
   Bielefeld_Braunschweig (
     2.00 ( L55 )
@@ -1597,22 +1597,22 @@ ROUTINGS NOS (
     3.00 ( L55 L56 )
   )
   Bielefeld_Frankfurt (
-    3.00 ( L18 L14 L15 )
+    3.00 ( L18 L19 L60 )
   )
   Bielefeld_Darmstadt (
     2.00 ( L18 L19 L60 L59 )
   )
   Bielefeld_Mannheim (
-    2.00 ( L18 L14 L15 L59 L62 )
+    2.00 ( L18 L19 L60 L59 L62 )
   )
   Bielefeld_Giessen (
-    2.00 ( L55 L56 L58 L67 )
+    2.00 ( L18 L19 )
   )
   Bielefeld_Fulda (
     2.00 ( L18 L19 L67 )
   )
   Bielefeld_Saarbruecken (
-    2.00 ( L18 L14 L16 L65 )
+    2.00 ( L18 L14 L17 L68 )
   )
   Bielefeld_Stuttgart (
     2.00 ( L18 L14 L16 L66 L71 )
@@ -1624,10 +1624,10 @@ ROUTINGS NOS (
     2.00 ( L18 L19 L67 L69 L84 L76 )
   )
   Bielefeld_Muenchen (
-    2.00 ( L18 L19 L67 L69 L84 L79 )
+    2.00 ( L18 L19 L67 L69 L87 L82 )
   )
   Bielefeld_Augsburg (
-    2.00 ( L55 L56 L34 L35 L84 )
+    2.00 ( L18 L19 L67 L69 L84 )
   )
   Bielefeld_Nuernberg (
     2.00 ( L18 L19 L67 L69 L87 )
@@ -1645,7 +1645,7 @@ ROUTINGS NOS (
     2.00 ( L56 L57 L60 )
   )
   Braunschweig_Stuttgart (
-    2.00 ( L41 L29 L28 L35 L74 )
+    2.00 ( L56 L34 L35 L74 )
   )
   Braunschweig_Karlsruhe (
     2.00 ( L55 L18 L14 L16 L66 )
@@ -1654,22 +1654,22 @@ ROUTINGS NOS (
     2.00 ( L41 L29 L30 L86 L82 )
   )
   Osnabrueck_Frankfurt (
-    2.00 ( L13 L7 L8 L19 L60 )
+    2.00 ( L13 L12 L18 L19 L60 )
   )
   Osnabrueck_Stuttgart (
-    2.00 ( L13 L7 L9 L58 L69 L74 )
+    2.00 ( L13 L12 L18 L19 L67 L69 L74 )
   )
   Osnabrueck_Muenchen (
-    2.00 ( L54 L53 L41 L29 L30 L86 L82 )
+    2.00 ( L13 L7 L9 L34 L35 L84 L79 )
   )
   Kassel_Frankfurt (
-    2.00 ( L57 L60 )
+    2.00 ( L58 L61 )
   )
   Kassel_Darmstadt (
     2.00 ( L57 L60 L59 )
   )
   Kassel_Mannheim (
-    2.00 ( L58 L61 L59 L62 )
+    2.00 ( L57 L60 L59 L62 )
   )
   Kassel_Giessen (
     2.00 ( L57 )
@@ -1684,7 +1684,7 @@ ROUTINGS NOS (
     2.00 ( L34 L35 L74 L71 )
   )
   Kassel_Muenchen (
-    2.00 ( L34 L35 L84 L79 )
+    2.00 ( L34 L35 L87 L82 )
   )
   Kassel_Nuernberg (
     2.00 ( L34 L35 L87 )
@@ -1696,7 +1696,7 @@ ROUTINGS NOS (
     35.00 ( L59 L62 )
   )
   Frankfurt_Kaiserslautern (
-    2.00 ( L59 L63 )
+    2.00 ( L15 L16 )
   )
   Frankfurt_Giessen (
     9.00 ( L60 )
@@ -1708,34 +1708,34 @@ ROUTINGS NOS (
     2.00 ( L61 )
   )
   Frankfurt_Saarbruecken (
-    5.00 ( L59 L63 L65 )
+    5.00 ( L15 L17 L68 )
   )
   Frankfurt_Stuttgart (
     19.00 ( L61 L69 L74 )
   )
   Frankfurt_Karlsruhe (
-    8.00 ( L59 L63 L66 )
+    8.00 ( L59 L62 L64 )
   )
   Frankfurt_Ulm (
-    5.00 ( L60 L67 L69 L84 L76 )
+    5.00 ( L59 L62 L64 L71 L72 )
   )
   Frankfurt_Konstanz (
     3.00 ( L61 L69 L74 L73 )
   )
   Frankfurt_Freiburg (
-    2.00 ( L59 L63 L66 L75 )
+    2.00 ( L59 L62 L64 L75 )
   )
   Frankfurt_Muenchen (
-    3.00 ( L61 L69 L84 L79 )
+    3.00 ( L61 L69 L87 L82 )
   )
   Frankfurt_Augsburg (
     2.00 ( L61 L69 L84 )
   )
   Frankfurt_Kempten (
-    2.00 ( L61 L69 L84 L79 L80 )
+    2.00 ( L61 L69 L87 L82 L80 )
   )
   Frankfurt_Passau (
-    2.00 ( L61 L69 L84 L79 L81 )
+    2.00 ( L61 L69 L87 L82 L81 )
   )
   Frankfurt_Nuernberg (
     23.00 ( L61 L69 L87 )
@@ -1753,7 +1753,7 @@ ROUTINGS NOS (
     4.00 ( L62 )
   )
   Darmstadt_Kaiserslautern (
-    2.00 ( L63 )
+    2.00 ( L62 L64 L66 )
   )
   Darmstadt_Giessen (
     2.00 ( L59 L60 )
@@ -1765,46 +1765,46 @@ ROUTINGS NOS (
     2.00 ( L59 L61 )
   )
   Darmstadt_Saarbruecken (
-    2.00 ( L63 L65 )
+    2.00 ( L62 L64 L70 )
   )
   Darmstadt_Stuttgart (
-    2.00 ( L63 L66 L71 )
+    2.00 ( L62 L64 L71 )
   )
   Darmstadt_Karlsruhe (
-    2.00 ( L63 L66 )
+    2.00 ( L62 L64 )
   )
   Darmstadt_Ulm (
-    2.00 ( L63 L66 L71 L72 )
+    2.00 ( L62 L64 L71 L72 )
   )
   Darmstadt_Freiburg (
-    2.00 ( L63 L66 L75 )
+    2.00 ( L62 L64 L75 )
   )
   Darmstadt_Muenchen (
-    2.00 ( L59 L61 L69 L84 L79 )
+    2.00 ( L62 L64 L71 L73 L78 L80 )
   )
   Darmstadt_Augsburg (
-    2.00 ( L59 L61 L69 L84 )
+    2.00 ( L62 L64 L71 L72 L76 )
   )
   Darmstadt_Nuernberg (
-    2.00 ( L59 L61 L69 L87 )
+    2.00 ( L62 L64 L71 L74 L87 )
   )
   Darmstadt_Wuerzburg (
     2.00 ( L59 L61 L69 )
   )
   Mannheim_Kaiserslautern (
-    4.00 ( L62 L63 )
+    4.00 ( L64 L66 )
   )
   Mannheim_Giessen (
     2.00 ( L62 L59 L60 )
   )
   Mannheim_Trier (
-    2.00 ( L64 L70 L68 )
+    2.00 ( L62 L59 L15 L17 )
   )
   Mannheim_Fulda (
     2.00 ( L62 L59 L61 )
   )
   Mannheim_Saarbruecken (
-    5.00 ( L62 L63 L65 )
+    5.00 ( L64 L70 )
   )
   Mannheim_Stuttgart (
     5.00 ( L64 L71 )
@@ -1816,7 +1816,7 @@ ROUTINGS NOS (
     2.00 ( L64 L71 L72 )
   )
   Mannheim_Konstanz (
-    2.00 ( L64 L75 L77 )
+    2.00 ( L64 L71 L73 )
   )
   Mannheim_Freiburg (
     2.00 ( L64 L71 L73 L77 )
@@ -1831,40 +1831,40 @@ ROUTINGS NOS (
     2.00 ( L64 L75 L77 L78 )
   )
   Mannheim_Nuernberg (
-    2.00 ( L64 L71 L74 L87 )
+    2.00 ( L62 L59 L61 L69 L87 )
   )
   Mannheim_Bayreuth (
     2.00 ( L64 L71 L74 L87 L86 )
   )
   Mannheim_Wuerzburg (
-    2.00 ( L64 L71 L74 )
+    2.00 ( L62 L59 L61 L69 )
   )
   Kaiserslautern_Trier (
-    2.00 ( L65 L68 )
+    2.00 ( L16 L17 )
   )
   Kaiserslautern_Saarbruecken (
-    2.00 ( L65 )
+    2.00 ( L66 L70 )
   )
   Kaiserslautern_Stuttgart (
     2.00 ( L66 L71 )
   )
   Kaiserslautern_Karlsruhe (
-    3.00 ( L65 L70 )
+    3.00 ( L66 )
   )
   Kaiserslautern_Muenchen (
-    2.00 ( L66 L71 L72 L76 L79 )
+    2.00 ( L66 L75 L77 L78 L80 )
   )
   Giessen_Fulda (
-    2.00 ( L60 L61 )
+    2.00 ( L67 )
   )
   Giessen_Stuttgart (
-    2.00 ( L57 L34 L35 L74 )
+    2.00 ( L67 L69 L74 )
   )
   Giessen_Karlsruhe (
     2.00 ( L67 L69 L74 L71 )
   )
   Giessen_Muenchen (
-    2.00 ( L60 L61 L69 L87 L82 )
+    2.00 ( L67 L69 L87 L82 )
   )
   Giessen_Nuernberg (
     2.00 ( L67 L69 L87 )
@@ -1879,7 +1879,7 @@ ROUTINGS NOS (
     2.00 ( L68 L70 L71 )
   )
   Trier_Karlsruhe (
-    2.00 ( L68 L70 )
+    2.00 ( L17 L16 L66 )
   )
   Trier_Muenchen (
     2.00 ( L68 L70 L75 L77 L78 L80 )
@@ -1888,7 +1888,7 @@ ROUTINGS NOS (
     2.00 ( L69 L74 )
   )
   Fulda_Karlsruhe (
-    2.00 ( L69 L74 L71 )
+    2.00 ( L61 L59 L62 L64 )
   )
   Fulda_Muenchen (
     2.00 ( L69 L84 L79 )
@@ -1966,16 +1966,16 @@ ROUTINGS NOS (
     5.00 ( L75 )
   )
   Karlsruhe_Muenchen (
-    4.00 ( L71 L73 L78 L80 )
+    4.00 ( L71 L72 L76 L79 )
   )
   Karlsruhe_Augsburg (
     2.00 ( L71 L72 L76 )
   )
   Karlsruhe_Kempten (
-    2.00 ( L71 L73 L78 )
+    2.00 ( L75 L77 L78 )
   )
   Karlsruhe_Nuernberg (
-    2.00 ( L71 L72 L76 L84 L87 )
+    2.00 ( L71 L74 L87 )
   )
   Karlsruhe_Bayreuth (
     2.00 ( L71 L74 L87 L86 )
@@ -1996,7 +1996,7 @@ ROUTINGS NOS (
     2.00 ( L76 L79 L80 )
   )
   Ulm_Nuernberg (
-    2.00 ( L76 L79 L82 )
+    2.00 ( L76 L84 L87 )
   )
   Ulm_Wuerzburg (
     2.00 ( L76 L84 )
@@ -2044,7 +2044,7 @@ ROUTINGS NOS (
     2.00 ( L79 L80 )
   )
   Augsburg_Nuernberg (
-    2.00 ( L79 L82 )
+    2.00 ( L84 L87 )
   )
   Augsburg_Bayreuth (
     2.00 ( L79 L82 L86 )
@@ -2059,7 +2059,7 @@ ROUTINGS NOS (
     2.00 ( L81 L82 L86 )
   )
   Passau_Wuerzburg (
-    2.00 ( L81 L79 L84 )
+    2.00 ( L81 L82 L87 )
   )
   Passau_Regensburg (
     2.00 ( L81 L82 L88 )
@@ -2068,7 +2068,7 @@ ROUTINGS NOS (
     5.00 ( L86 )
   )
   Nuernberg_Wuerzburg (
-    10.00 ( L82 L79 L84 )
+    10.00 ( L87 )
   )
   Nuernberg_Regensburg (
     9.00 ( L88 )
