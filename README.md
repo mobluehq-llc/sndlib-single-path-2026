@@ -4,12 +4,12 @@ SNDlib (sndlib.put.poznan.pl) is a public library of telecommunication network d
 
 The files here give feasible designs and their total costs for ten networks. For six of them we found no earlier single-path design. SNDlib's archive holds designs for four of them filed under the related model `U-U-E-N-S-A-N-N` (one module type per link), which are also valid designs for this problem: ours are cheaper for nobel-eu (earlier 901,580), cost266 (27,681,734.21) and ta2 (38,638,303.26); for zib54 the earlier design (11,026,881.36, S. Orlowski, ZIB, 2005) is cheaper than ours. Best known values are kept at https://www.mobluehq.com/blog/single-path-records.html
 
-For ta2, SNDlib lists the archive design at 38,638,303.26. Earlier versions of this record quoted 74,210,308.23, which was our checker's mistake: it counted ta2's pre-installed capacity cost (35,572,004.97, part of every design) twice. Our earlier ta2 designs (v1.1 to v1.5; the cheapest, v1.5, cost 41,070,703.56) were in fact more expensive than the archive design, so our earlier claim to have beaten it was wrong. The v1.6 design is 1.76% cheaper than it. The cost266 archive design installs more capacity than its routing needs: with the same routing and the cheapest sufficient modules it would cost 26,628,734.21 (our own re-pricing, not a filed design), and ours is 10.9% cheaper than that.
+For ta2, SNDlib lists the archive design at 38,638,303.26. Earlier versions of this record quoted 74,210,308.23, which was our checker's mistake: it counted ta2's pre-installed capacity cost (35,572,004.97, part of every design) twice. Our earlier ta2 designs (v1.1 to v1.5; the cheapest, v1.5, cost 41,070,703.56) were in fact more expensive than the archive design, so our earlier claim to have beaten it was wrong. The v1.6 design is 1.76% cheaper than it. The cost266 archive design installs more capacity than its routing needs: with the same routing and the cheapest sufficient modules it would cost 26,628,734.21 (our own re-pricing, not a filed design), and ours is 11.0% cheaper than that.
 
 | Network | Nodes / links / demands | Total cost (single path) |
 |---|---|---|
 | abilene | 12 / 15 / 132 | 194,271 |
-| cost266 | 37 / 57 / 1,332 | 23,718,589.83 |
+| cost266 | 37 / 57 / 1,332 | 23,696,784.24 |
 | france | 25 / 45 / 300 | 20,200 |
 | geant | 22 / 36 / 462 | 124,726 |
 | germany50 | 50 / 88 / 662 | 641,220 |
@@ -32,6 +32,8 @@ v1.4 (12 December 2026) adds cheaper designs for cost266 (23,731,895.23) and giu
 v1.5 (13 December 2026) adds cheaper designs for nobel-eu (857,890) and ta2 (41,070,703.56).
 
 v1.6 (22 December 2026) adds cheaper designs for ta2 (37,960,179.54), cost266 (23,718,589.83), giul39 (2,650), germany50 (641,220) and janos-us-ca (1,494,308), and corrects two statements: the ta2 archive value (see above), and the description of costs under "Check it yourself", which wrongly said routing and pre-installed costs are zero on all networks.
+
+v1.7 (24 December 2026) adds a cheaper cost266 design (23,696,784.24).
 
 For two networks there is a reference point from the easier version that allows splitting (`U-U-M-N-C-A-N-N`), whose optimum can only be lower or equal:
 - **germany50:** the split-routing problem was reported solved to optimality at 628,490 (H. Mittelmann, 2021; MIPLIB 2017 instance germany50-UUM, same link costs, module size and demands; MIPLIB still lists it as "hard"). Since a single-path design can never cost less than the split optimum, the design above is at most 2.03% above the single-path optimum.
