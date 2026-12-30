@@ -35,6 +35,8 @@ v1.6 (22 December 2026) adds cheaper designs for ta2 (37,960,179.54), cost266 (2
 
 v1.7 (24 December 2026) adds a cheaper cost266 design (23,696,784.24).
 
+v1.8 (30 December 2026) changes the text only: it adds the starting designs for germany50, cost266 and france under "How they were found".
+
 For two networks there is a reference point from the easier version that allows splitting (`U-U-M-N-C-A-N-N`), whose optimum can only be lower or equal:
 - **germany50:** the split-routing problem was reported solved to optimality at 628,490 (H. Mittelmann, 2021; MIPLIB 2017 instance germany50-UUM, same link costs, module size and demands; MIPLIB still lists it as "hard"). Since a single-path design can never cost less than the split optimum, the design above is at most 2.03% above the single-path optimum.
 - **france:** SNDlib lists 20,200 as both the best split-routing solution and its lower bound, so the single-path design above at 20,200 is optimal.
@@ -42,6 +44,8 @@ For two networks there is a reference point from the easier version that allows 
 ## How they were found
 
 With AL, the automated learning software developed by MOBLUEHQ, using the open-source HiGHS MILP solver.
+
+For germany50, cost266 and france, our search started from routes in SNDlib's archive: the designs sol2--germany50--U-U-M-N-C-A-N-N, sol2--cost266--U-U-M-N-C-A-N-N and sol2--france--U-U-M-N-C-A-N-N. The archive files do not name their submitters. These designs split some demands over several paths, so they do not solve the single-path problem. Earlier versions of this record did not say this.
 
 ## Check it yourself
 
